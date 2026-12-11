@@ -1,0 +1,1566 @@
+<!DOCTYPE html><html lang="vi"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 5: “May đo” những pháo đài trên biển — Công nghiệp quốc phòng Việt Nam - Sức mạnh nội lực</title>
+  <meta name="description" content="Những con tàu do đội ngũ cán bộ, kỹ sư, công nhân quốc phòng Việt Nam thiết kế, chế tạo không chỉ góp sức canh trời giữ biển của Tổ quốc mà còn góp phần làm giàu cho đất nước.">
+  <meta property="og:title" content="Bài 5: “May đo” những pháo đài trên biển — Công nghiệp quốc phòng Việt Nam - Sức mạnh nội lực">
+  <meta property="og:description" content="Những con tàu do đội ngũ cán bộ, kỹ sư, công nhân quốc phòng Việt Nam thiết kế, chế tạo không chỉ góp sức canh trời giữ biển của Tổ quốc mà còn góp phần làm giàu cho đất nước.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts: Merriweather, Be Vietnam Pro, Chakra Petch -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Chakra+Petch:wght@500;600;700&amp;family=Merriweather:ital,wght@0,700;0,900;1,700&amp;display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN & Shared Config -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script id="tailwind-config">tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        display: ['Merriweather', 'Georgia', 'serif'],
+        sans: ['"Be Vietnam Pro"', 'system-ui', 'sans-serif'],
+        tech: ['"Chakra Petch"', 'monospace'],
+      },
+      colors: {
+        'navy-deep': '#14284B',
+        'navy-mid': '#1D3866',
+        'ivory': '#F4F5EE',
+        'gold-chart': '#D49B35',
+        'gold-bright': '#FFE082',
+        'gold-warm': '#F3DFB0',
+        'sea-blue': '#2B6E8C',
+        'cyan-bright': '#67E8F9',
+        'paper-gray': '#F3F5F7',
+        'paper-cream': '#F4F2EC',
+        'paper-ice': '#EDF4F7',
+        'ink-dark': '#1B241E',
+      },
+    },
+  },
+};
+</script>
+
+  <!-- GSAP + ScrollTrigger & iframe-resizer -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/iframe-resizer@4.3.9/js/iframeResizer.contentWindow.min.js" defer></script>
+
+  <style>
+    :root {
+      --navy-deep: #14284B;
+      --navy-mid: #1D3866;
+      --ivory: #F4F5EE;
+      --gold-chart: #D49B35;
+      --gold-bright: #FFE082;
+      --sea-blue: #2B6E8C;
+    }
+
+    html {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: clip;
+    }
+
+    body {
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      color: #1B241E;
+      background-color: #F3F5F7;
+      overflow-x: clip;
+    }
+
+    .font-display {
+      font-family: 'Merriweather', Georgia, serif;
+    }
+
+    .font-tech {
+      font-family: 'Chakra Petch', monospace;
+    }
+
+    /* Justified editorial body copy */
+    .article-prose p,
+    .sapo-text,
+    .box-justified {
+      text-align: justify;
+      hyphens: none;
+      -webkit-hyphens: none;
+      line-height: 1.85;
+    }
+
+    .article-prose p {
+      font-size: 18px;
+      line-height: 1.95;
+      margin-bottom: 1.5rem;
+      color: #1B241E;
+    }
+
+    .article-prose p:last-child {
+      margin-bottom: 0;
+    }
+
+    /* Hero Title Gradients & Deep 3D 2-Layer Shadow */
+    .hero-title-white {
+      display: inline-block;
+      line-height: 1.28;
+      padding-top: 0.36em;
+      padding-bottom: 0.08em;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+      background: linear-gradient(180deg, #FFFFFF 0%, #E6EEF8 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 3px 0 #09152B) drop-shadow(0 12px 28px rgba(4, 10, 24, 0.85));
+    }
+
+    .hero-title-gold {
+      display: inline-block;
+      line-height: 1.28;
+      padding-top: 0.36em;
+      padding-bottom: 0.08em;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+      background: linear-gradient(180deg, #FFFDF0 0%, #FFE082 48%, #D49B35 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 3px 0 #09152B) drop-shadow(0 12px 28px rgba(4, 10, 24, 0.85));
+    }
+
+    .hero-title-cyan {
+      display: inline-block;
+      line-height: 1.28;
+      padding-top: 0.36em;
+      padding-bottom: 0.08em;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+      background: linear-gradient(180deg, #F0FDFF 0%, #7CEEFF 50%, #22B8DA 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      filter: drop-shadow(0 3px 0 #09152B) drop-shadow(0 12px 28px rgba(4, 10, 24, 0.85));
+    }
+
+    /* One-time metallic shimmer sweep on load (with generous padding so 3D shadow & Vietnamese diacritics are never clipped) */
+    @keyframes heroShimmerOnce {
+      0% { transform: translateX(-120%) skewX(-18deg); opacity: 0; }
+      20% { opacity: 0.45; }
+      100% { transform: translateX(220%) skewX(-18deg); opacity: 0; }
+    }
+
+    .hero-shimmer-sweep {
+      position: relative;
+      overflow: hidden;
+      padding: 0.25rem 1.25rem 0.65rem;
+    }
+
+    .hero-shimmer-sweep::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      width: 45%;
+      background: linear-gradient(90deg, transparent 0%, rgba(255, 224, 130, 0.35) 50%, transparent 100%);
+      pointer-events: none;
+      animation: heroShimmerOnce 1.6s cubic-bezier(0.22, 1, 0.36, 1) 0.35s 1 forwards;
+      opacity: 0;
+    }
+
+    /* Chamfered Stepped Gallery clip-path + shadow + hover dimming */
+    .chamfer-card {
+      clip-path: polygon(14px 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%, 0 14px);
+    }
+
+    .hero-card {
+      filter: drop-shadow(0 20px 36px rgba(5, 12, 28, 0.72));
+    }
+
+    .hero-collage:has(.hero-card:hover) .hero-card:not(:hover) {
+      opacity: 0.72;
+    }
+
+    .badge-gold-vertical {
+      background: linear-gradient(180deg, #FFE082 0%, #D49B35 60%, #C98218 100%);
+    }
+
+    /* Subtle naval chart coordinate grid */
+    .nautical-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(212, 155, 53, 0.08) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(212, 155, 53, 0.08) 1px, transparent 1px);
+      background-size: 56px 56px;
+    }
+
+    .nautical-grid-dark {
+      background-image:
+        linear-gradient(to right, rgba(103, 232, 249, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(103, 232, 249, 0.07) 1px, transparent 1px);
+      background-size: 48px 48px;
+    }
+
+    /* Hide scrollbar for horizontal reel */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Gallery interactive trigger hover */
+    .gallery-trigger {
+      cursor: zoom-in;
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    }
+
+    .gallery-trigger:hover img {
+      transform: scale(1.025);
+    }
+
+    .gallery-trigger img {
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Lightbox modal */
+    #lightbox-modal {
+      background-color: rgba(15, 29, 54, 0.94);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .gallery-trigger,
+      .gallery-trigger img,
+      .hero-shimmer-sweep::after {
+        transition: none;
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body class="bg-[#F3F5F7] text-[#1B241E] selection:bg-[#D49B35]/30 selection:text-[#14284B]">
+  <!-- Thanh tiến độ đọc mảnh trên cùng (ẩn khi chạy trong iframe nếu cần, tự động cập nhật khi cuộn) -->
+  <div id="reading-progress" class="fixed top-0 left-0 right-0 z-40 h-[3px] origin-left scale-x-0 pointer-events-none" style="background: linear-gradient(90deg, #2B6E8C 0%, #D49B35 100%);" aria-hidden="true"></div>
+
+  <!-- ===================================================================== -->
+  <!-- BÌA ĐẶC SAN (#hero-section) — PHƯƠNG ÁN 3 (4 KHUNG VÁT GÓC BẬC THANG) -->
+  <!-- ===================================================================== -->
+  <section id="hero-section" class="relative min-h-screen min-h-[100svh] w-full bg-[#14284B] text-[#F4F5EE] overflow-hidden flex flex-col justify-center p-2.5 sm:p-4 lg:p-5">
+    <!-- Hình nền vẽ nét kỹ thuật hàng hải & lớp phủ chuyển sắc mềm -->
+    <img src="./public/assets/aistudio/Gemini_Generated_Image_jkk3sujkk3sujkk3.png" alt aria-hidden="true" class="pointer-events-none select-none absolute inset-0 w-full h-full object-cover object-center opacity-85">
+    <div class="pointer-events-none absolute inset-0 bg-gradient-to-b from-[#14284B]/80 via-[#14284B]/35 to-[#14284B]/90" aria-hidden="true"></div>
+
+    <!-- Nền lưới tọa độ hải đồ & đường đồng mức mảnh -->
+    <div class="pointer-events-none absolute inset-0 nautical-grid-bg" aria-hidden="true"></div>
+    <svg class="pointer-events-none absolute inset-0 w-full h-full opacity-[0.08]" viewBox="0 0 1440 900" preserveAspectRatio="none" aria-hidden="true">
+      <g fill="none" stroke="#67E8F9" stroke-width="1">
+        <path d="M-40,180 C180,140 260,260 440,220 C620,180 760,90 980,130 C1180,165 1320,240 1500,190"></path>
+        <path d="M-40,210 C190,170 280,290 460,250 C640,210 780,120 1000,160 C1200,195 1330,270 1500,220" stroke-dasharray="6 6"></path>
+        <path d="M-60,640 C160,590 340,710 540,660 C740,610 920,520 1120,580 C1290,630 1390,600 1500,560"></path>
+        <path d="M-60,680 C180,630 360,750 560,700 C760,650 940,560 1140,620 C1310,670 1410,640 1500,600" stroke-dasharray="4 8"></path>
+        <circle cx="1240" cy="180" r="140" stroke-dasharray="3 5"></circle>
+        <circle cx="1240" cy="180" r="210"></circle>
+        <circle cx="180" cy="720" r="160" stroke-dasharray="5 5"></circle>
+      </g>
+    </svg>
+
+    <!-- Khung viền mảnh Vàng Hải Đồ bao quanh bìa -->
+    <div class="relative z-10 flex-1 flex flex-col justify-center gap-5 lg:gap-7 border border-[#D49B35]/55 px-3 py-6 sm:px-6 lg:px-8 lg:py-7">
+      <!-- TẦNG TRÊN: CHỈ HIỂN THỊ ĐÚNG 3 DÒNG VĂN BẢN + QUẦNG TỐI NHẸ TÂM ĐIỂM -->
+      <div class="relative max-w-7xl mx-auto w-full text-center flex flex-col items-center pt-1">
+        <!-- Quầng tối nhẹ chính giữa phía sau tiêu đề để chữ cực kỳ sắc nét -->
+        <div class="pointer-events-none absolute -inset-x-10 -inset-y-8 -z-10" style="background: radial-gradient(ellipse at center, rgba(14, 30, 59, 0.72) 0%, rgba(20, 40, 75, 0.32) 55%, transparent 78%);" aria-hidden="true"></div>
+
+        <!-- Dòng 1: Tên loạt bài -->
+        <div class="flex items-center justify-center gap-3 sm:gap-5 w-full max-w-3xl mb-1.5">
+          <span class="hidden sm:block h-[1px] flex-1 bg-gradient-to-r from-transparent to-[#F3DFB0]/70"></span>
+          <span class="hidden sm:block w-2 h-2 rotate-45 bg-[#D49B35]"></span>
+          <p class="font-tech uppercase tracking-[0.2em] sm:tracking-[0.26em] text-xs sm:text-sm md:text-base text-[#F3DFB0] font-semibold">
+            Công nghiệp quốc phòng Việt Nam - Sức mạnh nội lực
+          </p>
+          <span class="hidden sm:block w-2 h-2 rotate-45 bg-[#D49B35]"></span>
+          <span class="hidden sm:block h-[1px] flex-1 bg-gradient-to-l from-transparent to-[#F3DFB0]/70"></span>
+        </div>
+
+        <!-- Dòng 2: Huy hiệu Bài 5 -->
+        <div class="flex items-center justify-center gap-3 sm:gap-4 w-full max-w-md mb-0.5">
+          <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent via-[#FFE082]/60 to-[#FFE082]"></span>
+          <span class="badge-gold-vertical inline-block px-5 py-1 rounded-sm text-[#0D2137] font-tech font-bold text-sm sm:text-base uppercase tracking-[0.18em] shadow-md">
+            Bài 5
+          </span>
+          <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent via-[#FFE082]/60 to-[#FFE082]"></span>
+        </div>
+
+        <!-- Dòng 3: Tiêu đề H1 cỡ đại 2 hàng viết hoa, không rớt chữ "đài" -->
+        <h1 class="hero-shimmer-sweep font-display font-black text-center tracking-tight px-4 -mt-2 pb-2">
+          <span class="block text-[clamp(1.7rem,3.6vw,3.5rem)] leading-[1.2] whitespace-normal sm:whitespace-nowrap">
+            <span class="hero-title-white">“MAY ĐO”</span>
+            <span class="hero-title-gold whitespace-nowrap"> NHỮNG PHÁO ĐÀI</span>
+          </span>
+          <span class="block text-[clamp(2.3rem,5vw,4.7rem)] leading-[1.2] -mt-3 sm:-mt-4">
+            <span class="hero-title-cyan">TRÊN BIỂN</span>
+          </span>
+        </h1>
+      </div>
+
+      <!-- TẦNG DƯỚI: DẢI 4 KHUNG VÁT GÓC HẢI ĐỒ CỠ ĐẠI TRẢI RỘNG -->
+      <div class="w-full max-w-[1520px] mx-auto">
+        <div class="hero-collage relative grid grid-cols-2 lg:grid-cols-[1.05fr_1fr_1.15fr_1.45fr] gap-4 lg:gap-5 items-end pt-2 pb-1">
+          <!-- Đường chân trời ánh vàng – cyan mảnh chạy ngang phía sau kết nối 4 khung -->
+          <div class="pointer-events-none hidden lg:block absolute inset-x-0 top-1/2 -translate-y-1/2 h-[1px] bg-gradient-to-r from-transparent via-[#D49B35]/65 to-[#67E8F9]/65" aria-hidden="true"></div>
+
+          <!-- Khung 1 (Thiết kế bản vẽ — 4T7A9470) -->
+          <div class="hero-card relative z-10 lg:mb-0 transition-all duration-300 ease-out hover:-translate-y-2 hover:scale-[1.03] hover:z-30">
+            <div class="hero-parallax" data-speed="0.03">
+              <div class="chamfer-card p-[2px] bg-gradient-to-br from-[#FFE082]/85 via-[#D49B35]/70 to-[#67E8F9]/50">
+                <div class="chamfer-card overflow-hidden h-48 sm:h-60 lg:h-[310px] xl:h-[340px] bg-[#0E1E3B]">
+                  <img src="./public/assets/aistudio/4T7A9470.jpg" alt="2 kỹ sư mũ bảo hộ kiểm tra màn hình điều khiển CAD" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-[50%_20%]">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Khung 2 (Công nghệ hiện đại — Robot Z189) -->
+          <div class="hero-card relative z-10 lg:mb-4 transition-all duration-300 ease-out hover:-translate-y-2 hover:scale-[1.03] hover:z-30">
+            <div class="hero-parallax" data-speed="0.05">
+              <div class="chamfer-card p-[2px] bg-gradient-to-br from-[#FFE082]/85 via-[#D49B35]/70 to-[#67E8F9]/50">
+                <div class="chamfer-card overflow-hidden h-48 sm:h-60 lg:h-[345px] xl:h-[380px] bg-[#0E1E3B]">
+                  <img src="./public/assets/aistudio/Hoạt động sản xuất tại nhà máy Z189. ảnh Hoàng Triều_3.jpg" alt="Hoạt động sản xuất tự động hóa tại Nhà máy Z189" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-center">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Khung 3 (Đóng mới trên triền đà — Cần trục vàng Z189) -->
+          <div class="hero-card relative z-10 lg:mb-8 transition-all duration-300 ease-out hover:-translate-y-2 hover:scale-[1.03] hover:z-30">
+            <div class="hero-parallax" data-speed="0.075">
+              <div class="chamfer-card p-[2px] bg-gradient-to-br from-[#FFE082]/85 via-[#D49B35]/70 to-[#67E8F9]/50">
+                <div class="chamfer-card overflow-hidden h-48 sm:h-60 lg:h-[345px] xl:h-[380px] bg-[#0E1E3B]">
+                  <img src="./public/assets/aistudio/Hoạt động sản xuất sản phẩm kinh tế tại nhà máy Z189. ảnh Hoàng Triều.jpg" alt="Hoạt động sản xuất sản phẩm kinh tế tại Nhà máy Z189" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-center">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Khung 4 (Điểm chốt lớn nhất — Đội tàu rực rỡ Hồng Hà Z173) -->
+          <div class="hero-card relative z-10 lg:mb-2 transition-all duration-300 ease-out hover:-translate-y-2 hover:scale-[1.03] hover:z-30">
+            <div class="hero-parallax" data-speed="0.04">
+              <div class="chamfer-card p-[2px] bg-gradient-to-br from-[#FFE082]/85 via-[#D49B35]/70 to-[#67E8F9]/50">
+                <div class="chamfer-card overflow-hidden h-48 sm:h-60 lg:h-[375px] xl:h-[415px] bg-[#0E1E3B]">
+                  <img src="./public/assets/aistudio/Z173, Công ty TNHH Một thành viên Đóng tàu Hồng Hà. ẢNH HOÀNG TRIỀU_7.jpg" alt="Z173, Công ty TNHH Một thành viên Đóng tàu Hồng Hà" fetchpriority="high" decoding="async" class="w-full h-full object-cover object-center">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SAPO (#sapo) — Nền #F3F5F7, tách riêng ngay dưới Hero                  -->
+  <!-- ===================================================================== -->
+  <section id="sapo" class="bg-[#F3F5F7] py-14 sm:py-16 px-5 sm:px-8">
+    <div class="max-w-[700px] mx-auto border-t-4 border-[#2B6E8C] pt-8">
+      <p class="sapo-text text-[20px] font-medium text-[#14284B]">
+        Những con tàu do đội ngũ cán bộ, kỹ sư, công nhân quốc phòng Việt Nam thiết kế, chế tạo không chỉ góp sức canh trời giữ biển của Tổ quốc mà còn góp phần làm giàu cho đất nước. Qua nhiều năm tích lũy tri thức và kinh nghiệm, các nhà máy đóng tàu quân đội đã từng bước làm chủ công nghệ đóng tàu quân sự và khẳng định năng lực, uy tín trên thị trường đóng tàu thương mại quốc tế.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- MỤC 1 (#muc-1): Kỳ tích đóng tàu quân sự của Việt Nam — Nền #F3F5F7   -->
+  <!-- ===================================================================== -->
+  <section id="muc-1" class="bg-[#F3F5F7] text-[#1B241E] pt-4 pb-16 sm:pb-20">
+    <!-- Tiêu đề Mục 1 (Khối Chương Hải Đồ Cỡ Đại) -->
+    <div class="max-w-[1060px] mx-auto px-5 sm:px-8 pt-2 mb-10 sm:mb-12 text-center relative">
+      <div class="relative z-10 flex items-center justify-center gap-3 max-w-md mx-auto mb-4" aria-hidden="true">
+        <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-[#D49B35]/70"></span>
+        <span class="relative flex items-center justify-center w-4 h-4">
+          <span class="absolute inset-0 rounded-full border border-[#D49B35]/50"></span>
+          <span class="w-2 h-2 rotate-45 bg-[#D49B35]"></span>
+        </span>
+        <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-[#D49B35]/70"></span>
+      </div>
+      <h2 class="relative z-10 font-display font-black text-3xl sm:text-5xl lg:text-[3.35rem] xl:text-[3.75rem] leading-[1.38] sm:leading-[1.4] py-1 tracking-tight text-[#14284B] [text-wrap:balance]">
+        Kỳ tích đóng tàu quân sự của Việt Nam
+      </h2>
+      
+    <div class="chapter-underline relative z-10 flex items-center justify-center gap-2 mt-5 origin-center">
+        <span class="w-20 h-1 bg-[#D49B35]"></span>
+        <span class="w-6 h-1 bg-[#2B6E8C]"></span>
+      </div></div>
+
+    <!-- Đoạn 1 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 article-prose">
+      <p>
+        “Có những đồng chí lãnh đạo trước dự án tóc còn xanh, nhưng khi bàn giao con tàu đầu tiên thì tóc đã bạc đi nhiều”, Thượng tá Nguyễn Ngọc Tân, Phó Trưởng phòng Thiết kế công nghệ Nhà máy Z173, nhớ lại những ngày thực hiện dự án đóng tàu pháo TT-400TP cách đây khoảng 15 năm. Khi ấy, anh Tân là một kỹ sư trẻ, vừa trở về nước sau những năm tháng được đào tạo tại Liên bang Nga. Được giao nhiệm vụ phiên dịch tài liệu, anh có cơ hội tham gia nhiều công đoạn của dự án, trực tiếp chứng kiến những ngày tháng làm việc đầy áp lực của cán bộ, kỹ sư, công nhân nhà máy.
+      </p>
+    </div>
+
+    <!-- VỊ TRÍ 1: Ảnh tràn lề mở mục (1 ảnh, max-h-[75vh]) -->
+    <figure class="my-10 sm:my-12 max-w-[1180px] mx-auto px-4 sm:px-6 shutter-grid">
+      
+      <div class="gallery-trigger overflow-hidden rounded-sm border border-[#14284B]/15 shadow-md bg-[#E4E9EF]" data-caption="Toàn cảnh Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)">
+        
+      <img src="./public/assets/aistudio/Toàn cảnh nhà máy Z173. Ảnh HOÀNG TRIỀU_9.jpg" alt="Toàn cảnh Nhà máy Z173" loading="lazy" decoding="async" class="scrub-zoom w-full max-h-[75vh] aspect-[3/2] object-cover object-[50%_20%]"></div><figcaption class="mt-3 text-sm text-[#334155] font-normal">
+        Toàn cảnh Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)
+      </figcaption>
+    </figure>
+
+    <!-- Đoạn 2 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 article-prose">
+      <p>
+        Thời điểm ấy, hạ thủy tàu pháo TT-400TP là sự kiện đáng nhớ đối với ngành đóng tàu quân sự Việt Nam. Đây là lớp tàu pháo được trang bị hệ thống vũ khí điều khiển tự động, đảm nhiệm 4 nhóm nhiệm vụ chính: tác chiến trên biển; bảo vệ căn cứ, lực lượng và phương tiện quân sự trên biển; bảo vệ tàu dân sự trên biển; trinh sát chiến thuật cảnh giới mặt nước. TT-400TP có công suất trên 15.000 mã lực, có thể đạt tốc độ tối đa 32 hải lý/giờ. Khả năng dự trữ hơn 70 tấn nhiên liệu, 10 tấn nước ngọt cho phép tàu có thể thực hiện chuyến đi biển liên tục trong 30 ngày đêm. Tàu được thiết kế để có thể vận hành an toàn trong điều kiện sóng cấp 8, gió cấp 9-10. Được tích hợp nhiều hệ thống vũ khí, khí tài hiện đại như pháo AK-630, AK-176, tên lửa phòng không tầm thấp, hệ thống nhận biết ta và đối phương, hệ thống quang điện từ, radar tiên tiến…, TT-400TP là sản phẩm tàu chiến có hàm lượng kỹ thuật rất cao, chưa có tiền lệ đóng mới trong nước.
+      </p>
+    </div>
+
+    <!-- VỊ TRÍ 2: ★ NỀN NHẤN ĐẶC BIỆT 1 — STICKY SPLIT-SCREEN HỒ SƠ TÀU PHÁO TT-400TP -->
+    <div class="my-12 sm:my-14 bg-[#14284B] text-[#F4F5EE] nautical-grid-dark py-12 sm:py-16 px-5 sm:px-8 border-y border-[#D49B35]/40">
+      <div class="max-w-[1180px] mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+        <!-- Cột trái: Sticky trên Desktop -->
+        <div class="lg:col-span-5 lg:sticky lg:top-8 self-start space-y-6">
+          <div class="pb-4 border-b border-[#D49B35]/35">
+            
+            <h3 class="font-tech uppercase tracking-[0.14em] text-xl sm:text-2xl font-bold text-[#FFE082]">TÀU PHÁO TT-400TP
+            </h3>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3.5">
+            <div class="bg-[#1D3866]/90 border border-[#D49B35]/40 p-4 sm:p-5 rounded-sm flex items-center justify-between gap-4">
+              <div>
+                <div class="font-tech text-xs uppercase tracking-wider text-[#F3DFB0]">Công suất động lực</div>
+                
+              </div>
+              <div class="font-tech font-bold text-2xl text-[#FFE082] tabular-nums shrink-0">
+                &gt; <span class="counter-up" data-target="15000" data-format="vi">15.000</span> mã lực
+              </div>
+            </div>
+
+            <div class="bg-[#1D3866]/90 border border-[#D49B35]/40 p-4 sm:p-5 rounded-sm flex items-center justify-between gap-4">
+              <div>
+                <div class="font-tech text-xs uppercase tracking-wider text-[#F3DFB0]">Tốc độ tối đa</div>
+                
+              </div>
+              <div class="font-tech font-bold text-2xl text-[#67E8F9] tabular-nums shrink-0">
+                <span class="counter-up" data-target="32">32</span> hải lý/giờ
+              </div>
+            </div>
+
+            <div class="bg-[#1D3866]/90 border border-[#D49B35]/40 p-4 sm:p-5 rounded-sm flex items-center justify-between gap-4">
+              <div>
+                <div class="font-tech text-xs uppercase tracking-wider text-[#F3DFB0]">Hoạt động liên tục</div>
+                
+              </div>
+              <div class="font-tech font-bold text-2xl text-[#FFE082] tabular-nums shrink-0">
+                <span class="counter-up" data-target="30">30</span> ngày đêm
+              </div>
+            </div>
+
+            <div class="bg-[#1D3866]/90 border border-[#D49B35]/40 p-4 sm:p-5 rounded-sm flex items-center justify-between gap-4">
+              <div>
+                <div class="font-tech text-xs uppercase tracking-wider text-[#F3DFB0]">Khả năng chịu sóng gió</div>
+                
+              </div>
+              <div class="font-tech font-bold text-2xl text-[#67E8F9] shrink-0">
+                Sóng cấp 8
+              </div>
+            </div>
+          </div>
+
+          <p class="text-sm text-[#F4F5EE]/80 pt-2">
+            Công nhân viên, người lao động kiểm tra động cơ tàu trước ngày bàn giao (Ảnh: HOÀNG TRIỀU)
+          </p>
+        </div>
+
+        <!-- Cột phải: Xếp dọc 4 ảnh động cơ khổ lớn có tem 01 -> 04 -->
+        <div class="lg:col-span-7 space-y-6 shutter-grid">
+          
+
+          <figure class="relative">
+            <div class="gallery-trigger relative overflow-hidden rounded-sm border border-[#D49B35]/55 bg-[#0E1E3B] shadow-xl" data-caption="Công nhân viên, người lao động kiểm tra động cơ tàu trước ngày bàn giao (Ảnh: HOÀNG TRIỀU)">
+              
+              <img src="./public/assets/aistudio/Công nhân viên, người lao động kiểm tra động cơ tàu trước ngày bàn giao. Ảnh HOÀNG TRIỀU_1.jpg" alt="Công nhân viên kiểm tra động cơ tàu trước ngày bàn giao 1" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+            </div>
+          </figure>
+
+          <figure class="relative">
+            <div class="gallery-trigger relative overflow-hidden rounded-sm border border-[#D49B35]/55 bg-[#0E1E3B] shadow-xl" data-caption="Công nhân viên, người lao động kiểm tra động cơ tàu trước ngày bàn giao (Ảnh: HOÀNG TRIỀU)">
+              
+              <img src="./public/assets/aistudio/Công nhân viên, người lao động kiểm tra động cơ tàu trước ngày bàn giao. Ảnh HOÀNG TRIỀU_3.jpg" alt="Kiểm tra hệ thống động cơ tàu quân sự 2" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+            </div>
+          </figure>
+
+          <figure class="relative">
+            <div class="gallery-trigger relative overflow-hidden rounded-sm border border-[#D49B35]/55 bg-[#0E1E3B] shadow-xl" data-caption="Công nhân viên, người lao động kiểm tra động cơ tàu trước ngày bàn giao (Ảnh: HOÀNG TRIỀU)">
+              
+              <img src="./public/assets/aistudio/Công nhân viên, người lao động kiểm tra động cơ tàu trước ngày bàn giao. Ảnh HOÀNG TRIỀU_5.jpg" alt="Kiểm tra thông số kỹ thuật buồng máy tàu 3" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+            </div>
+          </figure>
+        <figure class="relative">
+            <div class="gallery-trigger relative overflow-hidden rounded-sm border border-[#D49B35]/55 bg-[#0E1E3B] shadow-xl" data-caption="Công nhân viên, người lao động kiểm tra động cơ tàu trước ngày bàn giao (Ảnh: HOÀNG TRIỀU)">
+              
+              <img src="./public/assets/aistudio/Công nhân viên, người lao động kiểm tra động cơ tàu trước ngày bàn giao. Ảnh HOÀNG TRIỀU_9.jpg" alt="Hoàn thiện kiểm định động cơ tàu trước bàn giao 4" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+            </div>
+          </figure></div>
+      </div>
+    </div>
+
+    <!-- Đoạn 3 & Đoạn 4 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 article-prose">
+      <p>
+        Đại tá Trần Thế Sơn, Bí thư Đảng ủy, Phó Giám đốc Nhà máy Z173, nhớ lại, nhà máy khi ấy đã chuyển dần từ sửa chữa sang đóng mới các phương tiện hiện đại phục vụ lực lượng chấp pháp trên biển, trong đó có các loạt tàu tuần tra cao tốc TT-200 và TT-400 cho Cảnh sát biển Việt Nam. Dù vậy, câu hỏi “tự đóng tàu chiến hay mua của nước ngoài” vẫn khiến những người làm công tác đóng tàu quân sự luôn trăn trở, bởi việc làm chủ công nghệ thiết kế, đóng mới tàu chiến có ý nghĩa đặc biệt quan trọng đối với nhiệm vụ quốc phòng.
+      </p>
+      <p>
+        Khi tiếp nhận nhiệm vụ đóng tàu pháo, Nhà máy Z173 đã đưa ra một lựa chọn chưa từng có tiền lệ. Theo Đại tá Trần Thế Sơn, thay vì bỏ ra 14 triệu USD mua gói thiết kế của đối tác và chịu những ràng buộc về số lượng tàu được đóng, nhà máy đề xuất Bộ Quốc phòng chỉ mua thiết kế sơ bộ với giá 900.000 USD, trên cơ sở đó phát triển mẫu tàu TT-400 thành lớp tàu pháo TT-400TP. Nhà máy Z173 phối hợp với các viện nghiên cứu hoàn thiện thiết kế công nghệ và thiết kế thi công, giúp Việt Nam chủ động về số lượng tàu đóng mới theo nhu cầu quốc phòng. Năm 2012, nhà máy bàn giao chiếc tàu pháo TT-400TP đầu tiên cho Quân chủng Hải quân; sau đó tiếp tục bàn giao các tàu còn lại trong loạt 6 chiếc, đánh dấu bước nhảy vọt về năng lực tự chủ công nghệ đóng tàu pháo của Việt Nam.
+      </p>
+    </div>
+
+    <!-- VỊ TRÍ 3: Thanh So sánh Chi phí Tương tác + Diptych 2 ảnh -->
+    <div class="max-w-[1040px] mx-auto px-5 sm:px-6 my-10 sm:my-12">
+      <!-- Khối so sánh chi phí -->
+      
+
+      <!-- Diptych 2 ảnh ngang -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 shutter-grid">
+        
+        <figure>
+          <div class="gallery-trigger overflow-hidden rounded-sm border border-[#14284B]/15 bg-[#E4E9EF]" data-caption="Toàn cảnh Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)">
+            <img src="./public/assets/aistudio/Toàn cảnh nhà máy Z173. Ảnh HOÀNG TRIỀU_12.jpg" alt="Toàn cảnh Nhà máy Z173" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+          </div>
+          <figcaption class="mt-2.5 text-sm text-[#334155]">
+            Khu vực triền đà đóng mới và sửa chữa tàu tại Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)
+          </figcaption>
+        </figure>
+      <figure>
+          <div class="gallery-trigger overflow-hidden rounded-sm border border-[#14284B]/15 bg-[#E4E9EF]" data-caption="Các hoạt động sửa chữa, bảo trì tại Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)">
+            <img src="./public/assets/aistudio/Các hoạt động sữa chữa, bảo trì tại Nhà máy Z173. Ảnh HOÀNG TRIỀU_10.jpg" alt="Cận cảnh kiểm tra chân vịt cỡ lớn tại Nhà máy Z173" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+          </div>
+          <figcaption class="mt-2.5 text-sm text-[#334155]">
+            Các hoạt động sửa chữa, bảo trì chân vịt cỡ lớn tại Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)
+          </figcaption>
+        </figure></div>
+    </div>
+
+    <!-- Đoạn 5 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 article-prose">
+      <p>
+        Toàn bộ tài liệu thiết kế cơ bản được đội ngũ kỹ sư Việt Nam (của Nhà máy Z173, Viện Thiết kế tàu quân sự, Viện Kỹ thuật Hải quân) biên dịch, Việt hóa. Dù đã có bản vẽ sơ bộ, việc “may đo” con tàu phù hợp với đặc thù hoạt động trên vùng biển Việt Nam, đáp ứng yêu cầu thực hiện nhiệm vụ và điều kiện sinh hoạt của bộ đội Hải quân vẫn là thách thức rất lớn. Các bước công nghệ đã được tính toán kỹ lưỡng nhưng quá trình thi công vẫn phát sinh rất nhiều khó khăn về kỹ thuật. Cả tập thể, từ chỉ huy nhà máy đến đội ngũ kỹ sư, công nhân, đều gồng mình làm việc 14-16 giờ mỗi ngày. Hàng loạt cuộc họp kỹ thuật diễn ra bất kể sáng sớm hay đêm khuya để tháo gỡ từng vướng mắc. Sau những ngày tháng căng thẳng ấy, khi chứng kiến tiếng pháo AK-176 nổ vang và bắn trúng đích trong ngày nghiệm thu trên biển, anh Tân và các đồng đội đều rưng rưng xúc động.
+      </p>
+    </div>
+
+    <!-- VỊ TRÍ 4: DẢI KHOANG ẢNH CO GIÃN FULL-BLEED (Interactive Accordion Strip trên Desktop, 2x2 trên Mobile) -->
+    <div class="w-full max-w-none px-0 my-12 sm:my-16">
+      <!-- Desktop Accordion Strip -->
+      <div id="accordion-strip" class="hidden lg:flex lg:h-[64vh] lg:min-h-[520px] lg:max-h-[700px] gap-1.5 shutter-grid">
+        
+
+        <div tabindex="0" class="accordion-panel gallery-trigger relative flex-[3.8] overflow-hidden border-y border-[#14284B]/20 bg-[#E4E9EF] transition-all duration-500 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D49B35]" data-caption="Công nhân viên, người lao động tại xí nghiệp cơ điện Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)">
+          <img src="./public/assets/aistudio/Công nhân viên, người lao động tại xí nghiệp cơ điện Nhà máy Z173. Ảnh HOÀNG TRIỀU_2.jpg" alt="Công nhân viên tại xí nghiệp cơ điện Nhà máy Z173" loading="lazy" decoding="async" class="w-full h-full object-cover object-[50%_10%]">
+          
+        </div>
+
+        <div tabindex="0" class="accordion-panel gallery-trigger relative flex-1 overflow-hidden border-y border-[#14284B]/20 bg-[#E4E9EF] transition-all duration-500 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D49B35]" data-caption="Công nhân viên, người lao động tại xí nghiệp cơ điện Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)">
+          <img src="./public/assets/aistudio/Công nhân viên, người lao động tại xí nghiệp cơ điện Nhà máy Z173. Ảnh HOÀNG TRIỀU_4.jpg" alt="Kiểm tra kỹ thuật hệ thống cơ điện tại Z173" loading="lazy" decoding="async" class="w-full h-full object-cover object-[50%_10%]">
+          
+        </div>
+
+        <div tabindex="0" class="accordion-panel gallery-trigger relative flex-1 overflow-hidden border-y border-[#14284B]/20 bg-[#E4E9EF] transition-all duration-500 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D49B35]" data-caption="Công nhân viên, người lao động tại xí nghiệp cơ điện Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)">
+          <img src="./public/assets/aistudio/Công nhân viên, người lao động tại xí nghiệp cơ điện Nhà máy Z173. Ảnh HOÀNG TRIỀU_6.jpg" alt="Đội ngũ kỹ thuật tại xí nghiệp cơ điện Nhà máy Z173" loading="lazy" decoding="async" class="w-full h-full object-cover object-[50%_10%]">
+          
+        </div>
+      <div tabindex="0" class="accordion-panel gallery-trigger relative flex-1 overflow-hidden border-y border-[#14284B]/20 bg-[#E4E9EF] transition-all duration-500 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D49B35]" data-caption="Kỹ sư Nhà máy Z173 kiểm tra bản vẽ kỹ thuật trên màn hình điều khiển (Ảnh: HOÀNG TRIỀU)">
+          <img src="./public/assets/aistudio/4T7A9470.jpg" alt="2 kỹ sư mũ bảo hộ kiểm tra màn hình điều khiển CAD" loading="lazy" decoding="async" class="w-full h-full object-cover object-[50%_10%]">
+          
+        </div></div>
+
+      <!-- Mobile & Tablet 2x2 (proxy tới 4 gallery-trigger chính để tổng Lightbox luôn đúng 44 ảnh) -->
+      <div class="grid grid-cols-2 gap-3 sm:gap-4 px-4 sm:px-6 lg:hidden shutter-grid">
+        
+        
+        
+        
+      <div class="gallery-proxy cursor-zoom-in overflow-hidden rounded-sm border border-[#14284B]/15 bg-[#E4E9EF]" data-accordion-proxy="0">
+          <img src="./public/assets/aistudio/Công nhân viên, người lao động tại xí nghiệp cơ điện Nhà máy Z173. Ảnh HOÀNG TRIỀU_2.jpg" alt="Công nhân viên tại xí nghiệp cơ điện Nhà máy Z173" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover object-[50%_10%]">
+        </div><div class="gallery-proxy cursor-zoom-in overflow-hidden rounded-sm border border-[#14284B]/15 bg-[#E4E9EF]" data-accordion-proxy="1">
+          <img src="./public/assets/aistudio/Công nhân viên, người lao động tại xí nghiệp cơ điện Nhà máy Z173. Ảnh HOÀNG TRIỀU_4.jpg" alt="Kiểm tra kỹ thuật hệ thống cơ điện tại Z173" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover object-[50%_10%]">
+        </div><div class="gallery-proxy cursor-zoom-in overflow-hidden rounded-sm border border-[#14284B]/15 bg-[#E4E9EF]" data-accordion-proxy="2">
+          <img src="./public/assets/aistudio/Công nhân viên, người lao động tại xí nghiệp cơ điện Nhà máy Z173. Ảnh HOÀNG TRIỀU_6.jpg" alt="Đội ngũ kỹ thuật tại xí nghiệp cơ điện Nhà máy Z173" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover object-[50%_10%]">
+        </div><div class="gallery-proxy cursor-zoom-in overflow-hidden rounded-sm border border-[#14284B]/15 bg-[#E4E9EF]" data-accordion-proxy="3">
+          <img src="./public/assets/aistudio/4T7A9470.jpg" alt="2 kỹ sư mũ bảo hộ kiểm tra màn hình điều khiển CAD" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover object-[50%_10%]">
+        </div></div>
+
+      <p class="max-w-[1200px] mx-auto px-5 sm:px-6 mt-3.5 text-sm text-[#334155]">
+        Công nhân viên, người lao động tại xí nghiệp cơ điện Nhà máy Z173 và đội ngũ kỹ sư kiểm tra bản vẽ kỹ thuật (Ảnh: HOÀNG TRIỀU)
+      </p>
+    </div>
+
+    <!-- Đoạn 6 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 article-prose">
+      <p>
+        Hơn một thập niên kể từ dấu mốc ấy, công nghệ đóng tàu tại Z173 đã có nhiều thay đổi. Thiếu tá quân nhân chuyên nghiệp Lưu Văn Lý, công tác tại Tổ sửa chữa 1, Xí nghiệp Vỏ tàu, đã có hơn 26 năm gắn bó với nhà máy. Anh nhớ, trước đây, việc phóng dạng tuyến hình, cắt phôi chủ yếu được thực hiện thủ công. Người thợ phải dựa nhiều vào kinh nghiệm tích lũy để đọc bản vẽ, nhận diện và lắp ghép các chi tiết. Ngày nay, với sự hỗ trợ của công nghệ số, bản vẽ 3D và máy móc hiện đại, công việc của người thợ thuận lợi hơn. Các chi tiết được bóc tách trên bản vẽ 3D, đưa lên máy cắt CNC tự động theo đúng kích thước, được đánh tên, đánh số rõ ràng. Nhờ đó, người thợ dễ dàng đọc hiểu bản vẽ, phân loại, tìm kiếm các chi tiết để lắp ráp, góp phần nâng cao rõ rệt năng suất lao động và chất lượng sản phẩm. “Đóng tàu quân sự đòi hỏi độ chính xác gần như tuyệt đối; chỉ cần sai lệch một vài milimet ở khâu đầu thì các công đoạn sau sẽ không thể lắp ghép. Bên cạnh việc tuân thủ nghiêm ngặt quy trình và bản vẽ, kinh nghiệm thực tế và sự sáng tạo của người thợ trực tiếp vẫn là yếu tố quyết định để xử lý những vị trí khó, rút ngắn thời gian hoàn thiện”, anh Lý nói.
+      </p>
+    </div>
+
+    <!-- VỊ TRÍ 5: Nhân vật + Cụm CNC (5 ảnh chia 2 hàng) -->
+    <div class="max-w-[1140px] mx-auto px-5 sm:px-6 my-10 sm:my-12 space-y-6">
+      <!-- Hàng trên: Diptych 2 ảnh lớn (Thiếu tá QNCN Lưu Văn Lý) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 shutter-grid">
+        
+        <figure>
+          <div class="gallery-trigger overflow-hidden rounded-sm border border-[#14284B]/15 bg-[#E4E9EF]" data-caption="Thiếu tá quân nhân chuyên nghiệp Lưu Văn Lý, công tác tại Tổ sửa chữa 1, Xí nghiệp Vỏ tàu, Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)">
+            <img src="./public/assets/aistudio/Thiếu tá quân nhân chuyên nghiệp Lưu Văn Lý, công tác tại Tổ sửa chữa 1, Xí nghiệp Vỏ tàu, đã có hơn.jpg" alt="Thiếu tá QNCN Lưu Văn Lý tại Xí nghiệp Vỏ tàu Z173" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_10%]">
+          </div>
+          <figcaption class="mt-2.5 text-sm text-[#334155]">
+            Thiếu tá QNCN Lưu Văn Lý, Tổ sửa chữa 1, Xí nghiệp Vỏ tàu, Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)
+          </figcaption>
+        </figure>
+      <figure>
+          <div class="gallery-trigger overflow-hidden rounded-sm border border-[#14284B]/15 bg-[#E4E9EF]" data-caption="Thiếu tá QNCN Lưu Văn Lý cùng đồng đội kiểm tra chi tiết vỏ tàu tại Z173 (Ảnh: HOÀNG TRIỀU)">
+            <img src="./public/assets/aistudio/Thiếu tá quân nhân chuyên nghiệp Lưu Văn Lý, công tác tại Tổ sửa chữa 1, Xí nghiệp Vỏ tàu, đã có hơn (5).jpg" alt="Thiếu tá QNCN Lưu Văn Lý kiểm tra chi tiết tại phân xưởng" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_10%]">
+          </div>
+          <figcaption class="mt-2.5 text-sm text-[#334155]">
+            Người thợ kiểm tra độ chính xác chi tiết trước khi lắp ghép (Ảnh: HOÀNG TRIỀU)
+          </figcaption>
+        </figure></div>
+
+      <!-- Hàng dưới: 3 cột máy cắt CNC -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 shutter-grid">
+        
+        <figure>
+          <div class="gallery-trigger overflow-hidden rounded-sm border border-[#14284B]/15 bg-[#E4E9EF]" data-caption="Công nhân vận hành máy cắt CNC tại Xí nghiệp Vỏ tàu, Z173 (Ảnh: HOÀNG TRIỀU)">
+            <img src="./public/assets/aistudio/Công nhân vận hành máy máy cắt CNC tại Xí nghiệp Vỏ tàu , Z173. Ảnh HOÀNG TRIỀU_1.jpg" alt="Công nhân vận hành máy cắt CNC tại Xí nghiệp Vỏ tàu Z173" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_10%]">
+          </div>
+        </figure>
+        <figure>
+          <div class="gallery-trigger overflow-hidden rounded-sm border border-[#14284B]/15 bg-[#E4E9EF]" data-caption="Công nhân vận hành máy cắt CNC tại Xí nghiệp Vỏ tàu, Z173 (Ảnh: HOÀNG TRIỀU)">
+            <img src="./public/assets/aistudio/Công nhân vận hành máy máy cắt CNC tại Xí nghiệp Vỏ tàu , Z173. Ảnh HOÀNG TRIỀU_3.jpg" alt="Vận hành cắt phôi thép tự động CNC tại Z173" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_10%]">
+          </div>
+        </figure>
+      <figure>
+          <div class="gallery-trigger overflow-hidden rounded-sm border border-[#14284B]/15 bg-[#E4E9EF]" data-caption="Công nhân vận hành máy cắt CNC tại Xí nghiệp Vỏ tàu, Z173 (Ảnh: HOÀNG TRIỀU)">
+            <img src="./public/assets/aistudio/Công nhân vận hành máy máy cắt CNC tại Xí nghiệp Vỏ tàu , Z173. Ảnh HOÀNG TRIỀU_6.jpg" alt="Đánh dấu chi tiết sau khi cắt CNC tại Xí nghiệp Vỏ tàu Z173" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_10%]">
+          </div>
+        </figure></div>
+      <p class="text-sm text-[#334155]">
+        Công nhân vận hành máy cắt CNC tại Xí nghiệp Vỏ tàu, Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)
+      </p>
+    </div>
+
+    <!-- Đoạn 7 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 article-prose">
+      <p>
+        Suốt 26 năm qua, người lính thợ ấy không còn nhớ đôi tay mình đã tạo hình bao nhiêu chi tiết, góp sức làm nên bao nhiêu con tàu quân sự. Nhưng niềm vui của anh mỗi khi một con tàu thử nghiệm thành công, được bàn giao cho đơn vị sử dụng, vẫn vẹn nguyên như những ngày đầu vào nghề. Với anh Lý, mọi vất vả đều xứng đáng khi công sức nhỏ bé của mình góp phần vào sự phát triển của nền công nghiệp quốc phòng.
+      </p>
+    </div>
+
+    <!-- VỊ TRÍ 6: BĂNG CHUYỀN TRIỀN ĐÀ TRƯỢT NGANG (Horizontal Shipyard Reel — 9 ảnh) -->
+    <div id="shipyard-reel-section" class="my-12 sm:my-14 py-8 bg-[#E8EEF4] border-y border-[#14284B]/15 overflow-hidden">
+      <div class="max-w-[1200px] mx-auto px-5 sm:px-6 mb-5 flex flex-wrap items-center justify-end gap-3">
+        <div class="flex items-center gap-3">
+          <div class="w-24 h-1.5 bg-[#14284B]/15 rounded-full overflow-hidden">
+            <div id="reel-progress-bar" class="h-full bg-[#D49B35] w-[11.1%] transition-all duration-300"></div>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button id="reel-prev" type="button" aria-label="Cuộn sang trái" class="w-8 h-8 rounded-sm border border-[#14284B]/25 bg-[#FFFFFF] text-[#14284B] flex items-center justify-center hover:bg-[#14284B] hover:text-[#FFE082] transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-left" class="lucide lucide-arrow-left w-4 h-4"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+            </button>
+            <button id="reel-next" type="button" aria-label="Cuộn sang phải" class="w-8 h-8 rounded-sm border border-[#14284B]/25 bg-[#FFFFFF] text-[#14284B] flex items-center justify-center hover:bg-[#14284B] hover:text-[#FFE082] transition-colors">
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="arrow-right" class="lucide lucide-arrow-right w-4 h-4"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div id="shipyard-reel-viewport" class="overflow-x-auto no-scrollbar px-5 sm:px-6 cursor-grab active:cursor-grabbing select-none">
+        <div id="shipyard-reel-track" class="flex gap-5 w-max">
+          <figure class="w-[82vw] sm:w-[60vw] lg:w-[44vw] shrink-0 snap-center">
+            <div class="gallery-trigger relative overflow-hidden rounded-sm border border-[#14284B]/20 bg-[#DCE5EE] shadow-md" data-caption="Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ (Ảnh: HOÀNG TRIỀU)">
+              <span class="absolute top-3 left-3 z-10 bg-[#14284B]/85 text-[#FFE082] font-tech text-xs font-bold px-2 py-0.5">01</span>
+              <img src="./public/assets/aistudio/Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ. Ảnh HOÀNG TRIỀU_2.jpg" alt="Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+            </div>
+          </figure>
+          <figure class="w-[82vw] sm:w-[60vw] lg:w-[44vw] shrink-0 snap-center">
+            <div class="gallery-trigger relative overflow-hidden rounded-sm border border-[#14284B]/20 bg-[#DCE5EE] shadow-md" data-caption="Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ (Ảnh: HOÀNG TRIỀU)">
+              <span class="absolute top-3 left-3 z-10 bg-[#14284B]/85 text-[#FFE082] font-tech text-xs font-bold px-2 py-0.5">02</span>
+              <img src="./public/assets/aistudio/Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ. Ảnh HOÀNG TRIỀU_4.jpg" alt="Gia công kết cấu thép thân vỏ tàu" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+            </div>
+          </figure>
+          <figure class="w-[82vw] sm:w-[60vw] lg:w-[44vw] shrink-0 snap-center">
+            <div class="gallery-trigger relative overflow-hidden rounded-sm border border-[#14284B]/20 bg-[#DCE5EE] shadow-md" data-caption="Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ (Ảnh: HOÀNG TRIỀU)">
+              <span class="absolute top-3 left-3 z-10 bg-[#14284B]/85 text-[#FFE082] font-tech text-xs font-bold px-2 py-0.5">03</span>
+              <img src="./public/assets/aistudio/Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ. Ảnh HOÀNG TRIỀU_5.jpg" alt="Lắp ghép tổng đoạn thân vỏ tàu tại Z173" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+            </div>
+          </figure>
+          <figure class="w-[82vw] sm:w-[60vw] lg:w-[44vw] shrink-0 snap-center">
+            <div class="gallery-trigger relative overflow-hidden rounded-sm border border-[#14284B]/20 bg-[#DCE5EE] shadow-md" data-caption="Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ (Ảnh: HOÀNG TRIỀU)">
+              <span class="absolute top-3 left-3 z-10 bg-[#14284B]/85 text-[#FFE082] font-tech text-xs font-bold px-2 py-0.5">04</span>
+              <img src="./public/assets/aistudio/Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ. Ảnh HOÀNG TRIỀU_12.jpg" alt="Gia công chi tiết thân vỏ tàu" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+            </div>
+          </figure>
+          <figure class="w-[82vw] sm:w-[60vw] lg:w-[44vw] shrink-0 snap-center">
+            <div class="gallery-trigger relative overflow-hidden rounded-sm border border-[#14284B]/20 bg-[#DCE5EE] shadow-md" data-caption="Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ (Ảnh: HOÀNG TRIỀU)">
+              <span class="absolute top-3 left-3 z-10 bg-[#14284B]/85 text-[#FFE082] font-tech text-xs font-bold px-2 py-0.5">05</span>
+              <img src="./public/assets/aistudio/Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ. Ảnh HOÀNG TRIỀU_13.jpg" alt="Đóng mới thân vỏ tàu quân sự trên triền đà" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+            </div>
+          </figure>
+          <figure class="w-[82vw] sm:w-[60vw] lg:w-[44vw] shrink-0 snap-center">
+            <div class="gallery-trigger relative overflow-hidden rounded-sm border border-[#14284B]/20 bg-[#DCE5EE] shadow-md" data-caption="Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ (Ảnh: HOÀNG TRIỀU)">
+              <span class="absolute top-3 left-3 z-10 bg-[#14284B]/85 text-[#FFE082] font-tech text-xs font-bold px-2 py-0.5">06</span>
+              <img src="./public/assets/aistudio/Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ. Ảnh HOÀNG TRIỀU_14.jpg" alt="Hoàn thiện kết cấu phần thân tàu" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+            </div>
+          </figure>
+          <figure class="w-[82vw] sm:w-[60vw] lg:w-[44vw] shrink-0 snap-center">
+            <div class="gallery-trigger relative overflow-hidden rounded-sm border border-[#14284B]/20 bg-[#DCE5EE] shadow-md" data-caption="Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ (Ảnh: HOÀNG TRIỀU)">
+              <span class="absolute top-3 left-3 z-10 bg-[#14284B]/85 text-[#FFE082] font-tech text-xs font-bold px-2 py-0.5">07</span>
+              <img src="./public/assets/aistudio/Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ. Ảnh HOÀNG TRIỀU_19.jpg" alt="Gia công và lắp ráp vỏ tàu tại Z173" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+            </div>
+          </figure>
+          <figure class="w-[82vw] sm:w-[60vw] lg:w-[44vw] shrink-0 snap-center">
+            <div class="gallery-trigger relative overflow-hidden rounded-sm border border-[#14284B]/20 bg-[#DCE5EE] shadow-md" data-caption="Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ (Ảnh: HOÀNG TRIỀU)">
+              <span class="absolute top-3 left-3 z-10 bg-[#14284B]/85 text-[#FFE082] font-tech text-xs font-bold px-2 py-0.5">08</span>
+              <img src="./public/assets/aistudio/Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ. Ảnh HOÀNG TRIỀU_21.jpg" alt="Hoàn thiện thân vỏ thép tàu quân sự" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+            </div>
+          </figure>
+          <figure class="w-[82vw] sm:w-[60vw] lg:w-[44vw] shrink-0 snap-center">
+            <div class="gallery-trigger relative overflow-hidden rounded-sm border border-[#14284B]/20 bg-[#DCE5EE] shadow-md" data-caption="Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ (Ảnh: HOÀNG TRIỀU)">
+              <span class="absolute top-3 left-3 z-10 bg-[#14284B]/85 text-[#FFE082] font-tech text-xs font-bold px-2 py-0.5">09</span>
+              <img src="./public/assets/aistudio/Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ. Ảnh HOÀNG TRIỀU_24.jpg" alt="Công nhân xí nghiệp vỏ tàu Z173 trong ca sản xuất" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+            </div>
+          </figure>
+        </div>
+      </div>
+
+      <div class="max-w-[1200px] mx-auto px-5 sm:px-6 mt-4">
+        <p class="text-sm text-[#334155]">
+          Công nhân xí nghiệp vỏ tàu gia công, đóng mới thân vỏ tại Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)
+        </p>
+      </div>
+    </div>
+
+    <!-- VỊ TRÍ 7: ★ NỀN NHẤN ĐẶC BIỆT 2 — Khối Tuyên ngôn BOX 1 (#1D3866, viền trên 3px #D49B35, 8/4) -->
+    <div class="max-w-[1060px] mx-auto px-5 sm:px-6 mt-12">
+      <div class="bg-[#1D3866] text-[#F4F5EE] border-t-[3px] border-[#D49B35] p-6 sm:p-9 rounded-sm shadow-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 items-center">
+          <div class="lg:col-span-8">
+            <p class="box-justified text-base sm:text-lg text-[#F4F5EE]">
+              Tháng 8-2026, Tổng công ty Sông Thu (Tổng cục Công nghiệp Quốc phòng, Bộ Quốc phòng) khởi công đóng mới tàu hộ vệ chống ngầm đa năng cho Quân chủng Hải quân với thời gian thi công dự kiến 36 tháng. Đây được kỳ vọng là tàu chiến đấu có quy mô lớn nhất và hiện đại nhất từ trước đến nay do Việt Nam tự chủ thiết kế, thi công và làm chủ vũ khí, khí tài.
+            </p>
+          </div>
+          <div class="lg:col-span-4 grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 gap-3">
+            <div class="bg-[#14284B] border border-[#D49B35]/40 px-4 py-3 rounded-sm">
+              <div class="font-tech text-xs uppercase tracking-wider text-[#F3DFB0]">Khởi công</div>
+              <div class="font-tech font-bold text-lg text-[#FFE082]">Tháng 8-2026</div>
+            </div>
+            <div class="bg-[#14284B] border border-[#D49B35]/40 px-4 py-3 rounded-sm">
+              <div class="font-tech text-xs uppercase tracking-wider text-[#F3DFB0]">Đơn vị </div>
+              <div class="font-tech font-bold text-lg text-[#67E8F9]">Tổng công ty Sông Thu</div>
+            </div>
+            <div class="bg-[#14284B] border border-[#D49B35]/40 px-4 py-3 rounded-sm">
+              <div class="font-tech text-xs uppercase tracking-wider text-[#F3DFB0]">Tiến độ dự kiến</div>
+              <div class="font-tech font-bold text-lg text-[#FFE082]">36 tháng thi công</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Đường sóng hải đồ ngăn cách Mục 1 -> Mục 2 -->
+  <div class="bg-[#F4F2EC] overflow-hidden" aria-hidden="true">
+    <svg class="w-full h-6 text-[#2B6E8C] opacity-[0.35]" viewBox="0 0 1440 24" preserveAspectRatio="none">
+      <path d="M0,12 C180,24 360,0 540,12 C720,24 900,0 1080,12 C1260,24 1350,8 1440,12" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+    </svg>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MỤC 2 (#muc-2): Những bản vẽ phá đi sửa lại nhiều lần — Nền #F4F2EC    -->
+  <!-- ===================================================================== -->
+  <section id="muc-2" class="bg-[#F4F2EC] text-[#1B241E] py-14 sm:py-20">
+    <!-- Tiêu đề Mục 2 (Khối Chương Hải Đồ Cỡ Đại) -->
+    <div class="max-w-[1060px] mx-auto px-5 sm:px-8 pt-2 mb-10 sm:mb-12 text-center relative">
+      <div class="relative z-10 flex items-center justify-center gap-3 max-w-md mx-auto mb-4" aria-hidden="true">
+        <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-[#D49B35]/70"></span>
+        <span class="relative flex items-center justify-center w-4 h-4">
+          <span class="absolute inset-0 rounded-full border border-[#D49B35]/50"></span>
+          <span class="w-2 h-2 rotate-45 bg-[#D49B35]"></span>
+        </span>
+        <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-[#D49B35]/70"></span>
+      </div>
+      <h2 class="relative z-10 font-display font-black text-3xl sm:text-5xl lg:text-[3.35rem] xl:text-[3.75rem] leading-[1.38] sm:leading-[1.4] py-1 tracking-tight text-[#14284B] [text-wrap:balance]">
+        Những bản vẽ phá đi sửa lại nhiều lần
+      </h2>
+      
+    <div class="chapter-underline relative z-10 flex items-center justify-center gap-2 mt-5 origin-center">
+        <span class="w-20 h-1 bg-[#D49B35]"></span>
+        <span class="w-6 h-1 bg-[#2B6E8C]"></span>
+      </div></div>
+
+    <!-- Đoạn 1 & Đoạn 2 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 article-prose">
+      <p>
+        “Thức đêm thức ngày để làm nhưng sau đó phá đi sửa lại là chuyện bình thường. Nhưng có lần tôi phải mất 1 tuần suy nghĩ mới đi đến quyết định: phá đi sửa lại”, Đại tá Phạm Thành Trung, Phó Viện trưởng Viện Thiết kế tàu quân sự (Tổng cục Công nghiệp Quốc phòng, Bộ Quốc phòng), kể về một trong những quyết định khó khăn nhất khi thực hiện đề án xây dựng phương tiện cho các hải đội dân quân thường trực.
+      </p>
+      <p>
+        Đó là năm 2019, khi viện được giao nhiệm vụ thiết kế 6 gam (loại) tàu, với tổng số lượng đóng mới trong giai đoạn 1 lên tới 54 chiếc. Theo Đại tá Phạm Thành Trung, ở thời điểm nhận nhiệm vụ, trong quân đội chưa có dự án nào có số lượng gam tàu cần thiết kế và số lượng tàu đóng mới lớn như vậy. Tổng thời gian chuẩn bị đề án và triển khai đóng tàu chỉ có 2 năm, riêng thời gian thiết kế là 6 tháng. Đây là nhiệm vụ đặc biệt khó khăn đối với một đơn vị nghiên cứu còn non trẻ. Thành lập năm 2009, những ngày đầu, Viện Thiết kế tàu quân sự chỉ có 12 cán bộ, cơ sở vật chất còn thiếu thốn. Đến năm 2017, viện mới tham gia thiết kế chưa đến 10 con tàu, thuộc khoảng 2-3 gam tàu. Khi được giao làm chủ nhiệm đề tài, Đại tá Phạm Thành Trung là người “già” nhất nhóm nghiên cứu, dù chưa đến 40 tuổi.
+      </p>
+    </div>
+
+    <!-- VỊ TRÍ 8: Diptych 2 ảnh -->
+    <div class="max-w-[1120px] mx-auto px-5 sm:px-6 my-10 sm:my-12">
+      <!-- Vị trí 8: Bố cục 2 cột bất đối xứng sạch sẽ, tách biệt hoàn toàn -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 lg:gap-8 items-start shutter-grid">
+        
+        <figure class="md:col-span-7">
+          <div class="gallery-trigger overflow-hidden rounded-sm border-4 border-[#FAF9F5] shadow-[0_18px_40px_rgba(20,40,75,0.16)] bg-[#E6E2D8]" data-caption="Cán bộ và các nghiên cứu viên trẻ của Viện Thiết kế tàu quân sự trao đổi ý tưởng, phác thảo thiết kế trên giấy (Ảnh: HOÀNG TRIỀU)">
+            <img src="./public/assets/aistudio/Cán bộ và các nghiên cứu viên trẻ của Viện Thiết kế tàu quân sự trao đổi ý tưởng, phác thảo thiết.jpg" alt="Cán bộ và nghiên cứu viên trẻ Viện Thiết kế tàu quân sự trao đổi ý tưởng" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_8%]">
+          </div>
+          <figcaption class="mt-2.5 text-sm text-[#334155]">
+            Cán bộ và các nghiên cứu viên trẻ của Viện Thiết kế tàu quân sự trao đổi ý tưởng, phác thảo thiết kế trên giấy (Ảnh: HOÀNG TRIỀU)
+          </figcaption>
+        </figure>
+      <figure class="md:col-span-5 md:mt-10">
+          <div class="gallery-trigger overflow-hidden rounded-sm border-4 border-[#FAF9F5] shadow-[0_22px_48px_rgba(20,40,75,0.22)] bg-[#E6E2D8]" data-caption="Các nghiên cứu viên trẻ của Viện Thiết kế tàu quân sự xây dựng phương án thiết kế, chế tạo sản phẩm mới (Ảnh: HOÀNG TRIỀU)">
+            <img src="./public/assets/aistudio/Các nghiên cứu viên trẻ của Viện Thiết kế tàu quân sự xây dựng phương án thiết kế, chế tạo sản ph.jpg" alt="Các nghiên cứu viên trẻ Viện Thiết kế tàu quân sự làm việc toàn phòng" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_8%]">
+          </div>
+          <figcaption class="mt-2.5 text-sm text-[#334155]">
+            Các nghiên cứu viên trẻ của Viện Thiết kế tàu quân sự xây dựng phương án thiết kế, chế tạo sản phẩm mới (Ảnh: HOÀNG TRIỀU)
+          </figcaption>
+        </figure></div>
+    </div>
+
+    <!-- Đoạn 3 & Đoạn 4 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 article-prose">
+      <p>
+        Anh Trung và các đồng đội hiểu rằng, để thiết kế được những con tàu phù hợp, trước hết phải hiểu những người sẽ trực tiếp sử dụng chúng. Hải đội dân quân thường trực là lực lượng có nhiệm vụ hỗ trợ ngư dân yên tâm vươn khơi, bám biển, tham gia lao động sản xuất và thực hiện nhiệm vụ bảo vệ chủ quyền biển, đảo. Nhiều cán bộ, chiến sĩ xuất thân là ngư dân, có những đặc thù riêng về điều kiện làm việc và thói quen sinh hoạt mà người thiết kế phải tính đến. Mỗi vùng biển lại có những đặc điểm khác nhau về điều kiện tự nhiên, tập quán hoạt động của ngư dân, đòi hỏi các gam tàu phải được thiết kế phù hợp với thực tiễn từng địa phương. Thách thức lớn đối với đội ngũ kỹ sư là phải dung hòa những yêu cầu kỹ thuật đôi khi trái ngược nhau. Con tàu vừa phải bảo đảm khả năng cơ động, hoạt động ổn định trong điều kiện sóng gió, đáp ứng các yêu cầu đặc thù của nhiệm vụ quốc phòng, vừa phải có đủ không gian chứa nhiên liệu, thực phẩm cho hải trình kéo dài tới 2 tháng liên tục và bảo đảm điều kiện ăn ở, sinh hoạt cho lực lượng dân quân.
+      </p>
+      <p>
+        Sau nhiều tháng làm việc ngày đêm, bản thiết kế chi tiết đã gần hoàn thành. Thế nhưng, qua nhiều vòng khảo sát thực tế, Đại tá Phạm Thành Trung nhận thấy cách bố trí không gian trên tàu vẫn chưa thật sự thông thoáng, phù hợp với điều kiện và thói quen sinh hoạt của người sử dụng. Tiến độ rất gấp, công sức của anh em đã bỏ ra không ít. Sau 1 tuần trăn trở, anh Trung đi đến một quyết định khó khăn: bỏ gần như toàn bộ bản vẽ chi tiết để thiết kế lại từ đầu. Những con tàu này sẽ đồng hành cùng lực lượng dân quân trong hàng chục năm. Thương những người lính, những ngư dân quanh năm lênh đênh trên biển, trách nhiệm nghề nghiệp không cho phép người kỹ sư quân sự chấp nhận một phương án thiết kế chưa thật sự phù hợp chỉ vì muốn kịp tiến độ. Các kỹ sư của viện đồng lòng, quyết tâm làm lại và sau đó đã hoàn thành bản thiết kế đúng thời hạn.
+      </p>
+    </div>
+
+    <!-- VỊ TRÍ 9: Bố cục bất đối xứng 3 ảnh + đường gióng kỹ thuật mảnh #2B6E8C/30 -->
+    <div class="max-w-[1180px] mx-auto px-5 sm:px-6 my-10 sm:my-12">
+      <div class="relative p-4 sm:p-6 border border-[#2B6E8C]/30 bg-[#FAF9F5]/60 rounded-sm">
+        <div class="pointer-events-none absolute top-0 bottom-0 left-1/2 border-l border-dashed border-[#2B6E8C]/25 hidden lg:block" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute left-0 right-0 top-1/2 border-t border-dashed border-[#2B6E8C]/25 hidden lg:block" aria-hidden="true"></div>
+
+        <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-5 items-center shutter-grid">
+          
+          <figure class="lg:col-span-7">
+            <div class="gallery-trigger overflow-hidden rounded-sm border-2 border-[#FAF9F5] shadow-md bg-[#E6E2D8]" data-caption="Các nghiên cứu viên trẻ của Viện Thiết kế tàu quân sự xây dựng phương án thiết kế, chế tạo sản phẩm mới (Ảnh: HOÀNG TRIỀU)">
+              <img src="./public/assets/aistudio/Các nghiên cứu viên trẻ của Viện Thiết kế tàu quân sự xây dựng phương án thiết kế, chế tạo sản ph (2).jpg" alt="Nghiên cứu viên trẻ Viện Thiết kế tàu quân sự" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover object-[50%_10%]">
+            </div>
+          </figure>
+        <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-5">
+            <figure class="lg:pr-6">
+              <div class="gallery-trigger overflow-hidden rounded-sm border-2 border-[#FAF9F5] shadow-md bg-[#E6E2D8]" data-caption="Các nghiên cứu viên trẻ của Viện Thiết kế tàu quân sự xây dựng phương án thiết kế, chế tạo sản phẩm mới (Ảnh: HOÀNG TRIỀU)">
+                <img src="./public/assets/aistudio/Các nghiên cứu viên trẻ của Viện Thiết kế tàu quân sự xây dựng phương án thiết kế, chế tạo sản ph (3).jpg" alt="Thảo luận phương án thiết kế tàu mới" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover object-[50%_10%]">
+              </div>
+            </figure>
+            <figure class="lg:pl-6">
+              <div class="gallery-trigger overflow-hidden rounded-sm border-2 border-[#FAF9F5] shadow-md bg-[#E6E2D8]" data-caption="Các nghiên cứu viên trẻ của Viện Thiết kế tàu quân sự xây dựng phương án thiết kế, chế tạo sản phẩm mới (Ảnh: HOÀNG TRIỀU)">
+                <img src="./public/assets/aistudio/Các nghiên cứu viên trẻ của Viện Thiết kế tàu quân sự xây dựng phương án thiết kế, chế tạo sản ph (4).jpg" alt="Kỹ sư trẻ hoàn thiện bản vẽ kỹ thuật" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover object-[50%_10%]">
+              </div>
+            </figure>
+          </div></div>
+      </div>
+      <p class="mt-3 text-sm text-[#334155]">
+        Các nghiên cứu viên trẻ của Viện Thiết kế tàu quân sự xây dựng phương án thiết kế, chế tạo sản phẩm mới (Ảnh: HOÀNG TRIỀU)
+      </p>
+    </div>
+
+    <!-- Đoạn 5 & Đoạn 6 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 article-prose">
+      <p>
+        Khi thiết kế được phê duyệt, một thách thức khác lại đặt ra. Với số lượng lớn tàu được đóng đồng thời tại nhiều nhà máy quân đội trên cả nước, Viện phải thực hiện một khối lượng bản vẽ khổng lồ, đồng thời giữ vai trò trung tâm giám sát, bảo đảm các tàu xuất xưởng có chất lượng và thiết kế đồng nhất. Theo Đại tá Phạm Thành Trung, ngay cả những chi tiết tưởng chừng rất nhỏ như vị trí công tắc, ổ cắm điện cũng phải được bố trí thống nhất để người sử dụng có thể thao tác chính xác trong những điều kiện khó khăn. Để bảo đảm sự chuẩn xác ấy, công tác kiểm tra được thực hiện theo từng công đoạn. Sau khi hoàn thành mỗi phần việc, bộ phận chuyên trách phải kiểm tra, xác nhận đạt yêu cầu mới chuyển sang công đoạn tiếp theo. Việc kiểm tra cuốn chiếu giúp phát hiện, xử lý kịp thời những sai sót, tránh phải tháo dỡ, làm lại khi sản phẩm đã lắp ráp hoàn chỉnh, gây tốn kém thời gian và chi phí.
+      </p>
+      <p>
+        Ngay trong những ngày dịch Covid-19 diễn biến phức tạp, cán bộ Viện Thiết kế tàu quân sự vẫn phải di chuyển bằng đường bộ qua nhiều địa phương trên cả nước như Hải Phòng, Đà Nẵng, TPHCM, Cần Thơ… để giám sát thi công và nghiệm thu sản phẩm. Những nỗ lực của đội ngũ kỹ sư đã được đền đáp khi 54 chiếc tàu thuộc giai đoạn 1 được đưa vào sử dụng, đáp ứng tốt yêu cầu thực hiện nhiệm vụ của lực lượng dân quân biển. “Các tàu giai đoạn 1 khi đưa vào trang bị thực tế hoạt động rất tốt, đáp ứng đầy đủ các chỉ tiêu kỹ thuật theo thiết kế được phê duyệt, bảo đảm điều kiện ăn ở, sinh hoạt cho lực lượng dân quân. Đây là niềm tự hào lớn, khẳng định uy tín của Viện Thiết kế tàu quân sự”, Đại tá Phạm Thành Trung chia sẻ.
+      </p>
+    </div>
+
+    <!-- Đoạn 7 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 mt-6 article-prose">
+      <p>
+        Thành công của dự án góp phần hiện thực hóa chủ trương xây dựng các hải đội dân quân thường trực tham gia bảo vệ chủ quyền biển, đảo, giúp ngư dân yên tâm vươn khơi, bám biển. Kết quả ấy giúp viện khẳng định năng lực và uy tín trong toàn quân. Đến nay, viện đã làm chủ công nghệ thiết kế hơn 20 gam tàu bằng chính trí tuệ của đội ngũ kỹ sư Việt Nam mà không cần thuê chuyên gia nước ngoài. Từ nay đến năm 2030, viện được giao nhiệm vụ thiết kế khoảng 36 loại tàu, xuồng mới phục vụ quá trình hiện đại hóa quân đội.
+      </p>
+    </div>
+  </section>
+
+  <!-- Đường sóng hải đồ ngăn cách Mục 2 -> Mục 3 -->
+  <div class="bg-[#EDF4F7] overflow-hidden" aria-hidden="true">
+    <svg class="w-full h-6 text-[#2B6E8C] opacity-[0.35]" viewBox="0 0 1440 24" preserveAspectRatio="none">
+      <path d="M0,12 C180,0 360,24 540,12 C720,0 900,24 1080,12 C1260,0 1350,16 1440,12" fill="none" stroke="currentColor" stroke-width="1.5"></path>
+    </svg>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MỤC 3 (#muc-3): Vươn ra thị trường quốc tế — Nền #EDF4F7              -->
+  <!-- ===================================================================== -->
+  <section id="muc-3" class="bg-[#EDF4F7] text-[#1B241E] py-14 sm:py-20">
+    <!-- Tiêu đề Mục 3 (Khối Chương Hải Đồ Cỡ Đại) -->
+    <div class="max-w-[1060px] mx-auto px-5 sm:px-8 pt-2 mb-10 sm:mb-12 text-center relative">
+      <div class="relative z-10 flex items-center justify-center gap-3 max-w-md mx-auto mb-4" aria-hidden="true">
+        <span class="h-[1px] flex-1 bg-gradient-to-r from-transparent to-[#D49B35]/70"></span>
+        <span class="relative flex items-center justify-center w-4 h-4">
+          <span class="absolute inset-0 rounded-full border border-[#D49B35]/50"></span>
+          <span class="w-2 h-2 rotate-45 bg-[#D49B35]"></span>
+        </span>
+        <span class="h-[1px] flex-1 bg-gradient-to-l from-transparent to-[#D49B35]/70"></span>
+      </div>
+      <h2 class="relative z-10 font-display font-black text-3xl sm:text-5xl lg:text-[3.35rem] xl:text-[3.75rem] leading-[1.38] sm:leading-[1.4] py-1 tracking-tight text-[#14284B] [text-wrap:balance]">
+        Vươn ra thị trường quốc tế
+      </h2>
+      
+    <div class="chapter-underline relative z-10 flex items-center justify-center gap-2 mt-5 origin-center">
+        <span class="w-20 h-1 bg-[#D49B35]"></span>
+        <span class="w-6 h-1 bg-[#2B6E8C]"></span>
+      </div></div>
+
+    <!-- Đoạn 1 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 article-prose">
+      <p>
+        Trong một lần tham gia thử nghiệm tàu cao tốc trên biển, Trung tá Nguyễn Thị Minh Tuyết, Phó Trưởng phòng Kế hoạch sản xuất Nhà máy Z189, đã có một trải nghiệm khó quên. Chiếc tàu được chế tạo bằng hợp kim nhôm chòng chành giữa những con sóng lớn. Có lúc, chị bị hất văng sang một bên xuồng. Gắn bó gần 20 năm với Nhà máy Z189, hiện phụ trách quản lý các hợp đồng xuất khẩu và trực tiếp tham gia đàm phán với đối tác nước ngoài, chị Tuyết hiểu rất rõ những yêu cầu khắt khe của khách hàng quốc tế đối với mỗi con tàu được đóng tại Việt Nam. Những chuyến thử tàu như thế cũng giúp chị và đồng đội càng thấm thía ý nghĩa của việc bảo đảm chất lượng ngay từ những công đoạn đầu tiên tại xưởng.
+      </p>
+    </div>
+
+    <!-- VỊ TRÍ 10: Ảnh tràn lề mở không gian Z189 (1 ảnh, max-h-[75vh]) -->
+    <figure class="my-10 sm:my-12 max-w-[1180px] mx-auto px-4 sm:px-6 shutter-grid">
+      
+      <div class="gallery-trigger overflow-hidden rounded-sm border border-[#14284B]/15 shadow-md bg-[#DCE7EE]" data-caption="Toàn cảnh Nhà máy Z189 (Ảnh: HOÀNG TRIỀU)">
+        
+      <img src="./public/assets/aistudio/Toàn cảnh nhà máy Z189. ảnh Hoàng Triều.jpg" alt="Toàn cảnh Nhà máy Z189" loading="lazy" decoding="async" class="scrub-zoom w-full max-h-[75vh] aspect-[3/2] object-cover object-[50%_20%]"></div><figcaption class="mt-3 text-sm text-[#334155]">
+        Toàn cảnh Nhà máy Z189 (Ảnh: HOÀNG TRIỀU)
+      </figcaption>
+    </figure>
+
+    <!-- Đoạn 2 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 article-prose">
+      <p>
+        Năm 2006, Nhà máy Z189 bắt đầu đóng tàu xuất khẩu, hợp tác với Tập đoàn đóng tàu Damen (Hà Lan). Ban đầu, đối tác đặt hàng những sản phẩm nhỏ, kích thước chỉ khoảng 8m, sau đó là các tàu thương mại có chiều dài 20-50m. Những đơn hàng ấy giúp Z189 khẳng định năng lực. Damen sau đó ký hợp đồng với Z189 gia công vỏ cho 2 tàu cứu hộ tàu ngầm của Hải quân Hoàng gia Australia theo thiết kế do đối tác cung cấp. Những kinh nghiệm tích lũy được trong quá trình hợp tác quốc tế giúp Z189 đảm nhận dự án đóng tàu tìm kiếm cứu nạn tàu ngầm đa năng MSSARS 9316 (Yết Kiêu - 927) cho Quân chủng Hải quân Việt Nam. Trong dự án này, Z189 chủ động tổ chức sản xuất và thi công; Damen giữ vai trò thầu phụ, hỗ trợ thiết kế cơ bản, tư vấn kỹ thuật và chuyên gia. Toàn bộ thiết kế công nghệ, lập dự toán và chuỗi cung ứng vật tư thiết bị đều do kỹ sư Việt Nam đảm nhận.
+      </p>
+    </div>
+
+    <!-- VỊ TRÍ 11: ★ NỀN NHẤN ĐẶC BIỆT 3 (#14284B) — Hồ sơ MSSARS 9316 / Yết Kiêu - 927 (BOX 2) + Diptych 2 ảnh -->
+    <div class="my-12 sm:my-14 bg-[#14284B] text-[#F4F5EE] nautical-grid-dark py-12 sm:py-14 px-5 sm:px-8 border-y border-[#D49B35]/40">
+      <div class="max-w-[1120px] mx-auto">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-8 pb-4 border-b border-[#D49B35]/30">
+          <h3 class="font-tech uppercase tracking-[0.16em] text-lg sm:text-xl font-bold text-[#FFE082]">TÀU TÌM KIẾM CỨU NẠN TÀU NGẦM MSSARS 9316 (YẾT KIÊU - 927)
+          </h3>
+          
+        </div>
+
+        <!-- Khối trên: 2 cột 7 / 5 -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start mb-10">
+          <div class="lg:col-span-7 bg-[#1D3866]/90 border-l-4 border-[#D49B35] p-6 sm:p-7 rounded-sm">
+            <p class="box-justified text-base sm:text-lg text-[#F4F5EE]">
+              Tàu tìm kiếm cứu nạn tàu ngầm đa năng MSSARS 9316 (Yết Kiêu - 927) có lượng giãn nước 3.950 tấn, chiều dài 93,11m, chiều rộng lớn nhất 15,99m, cao mạn 7,20m, chiều chìm lớn nhất 4,25m, vận tốc tối đa 15,7 hải lý/giờ. Tàu được trang bị hệ thống động lực, khí tài, thiết bị y tế, cứu sinh, cứu nạn tàu ngầm hiện đại. Tàu có thể hoạt động liên tục trên biển 30 ngày đêm, tầm hoạt động 4.000 hải lý; khả năng chịu sóng cấp 9, gió cấp 12.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-3">
+            <div class="bg-[#1D3866] border border-[#D49B35]/35 px-4 py-3 flex items-center justify-between rounded-sm">
+              <span class="font-tech text-xs uppercase tracking-wider text-[#F3DFB0]">Lượng giãn nước</span>
+              <span class="font-tech font-bold text-xl text-[#FFE082] tabular-nums">
+                <span class="counter-up" data-target="3950" data-format="vi">3.950</span> tấn
+              </span>
+            </div>
+            <div class="bg-[#1D3866] border border-[#D49B35]/35 px-4 py-3 flex items-center justify-between rounded-sm">
+              <span class="font-tech text-xs uppercase tracking-wider text-[#F3DFB0]">Kích thước chính</span>
+              <span class="font-tech font-bold text-lg text-[#67E8F9] tabular-nums">93,11m × 15,99m</span>
+            </div>
+            <div class="bg-[#1D3866] border border-[#D49B35]/35 px-4 py-3 flex items-center justify-between rounded-sm">
+              <span class="font-tech text-xs uppercase tracking-wider text-[#F3DFB0]">Vận tốc tối đa</span>
+              <span class="font-tech font-bold text-lg text-[#FFE082] tabular-nums">15,7 hải lý/giờ</span>
+            </div>
+            <div class="bg-[#1D3866] border border-[#D49B35]/35 px-4 py-3 flex items-center justify-between rounded-sm">
+              <span class="font-tech text-xs uppercase tracking-wider text-[#F3DFB0]">Tầm hoạt động</span>
+              <span class="font-tech font-bold text-lg text-[#67E8F9] tabular-nums">
+                <span class="counter-up" data-target="4000" data-format="vi">4.000</span> hải lý / 30 ngày đêm
+              </span>
+            </div>
+            <div class="bg-[#1D3866] border border-[#D49B35]/35 px-4 py-3 flex items-center justify-between rounded-sm sm:col-span-2 lg:col-span-1">
+              <span class="font-tech text-xs uppercase tracking-wider text-[#F3DFB0]">Khả năng chịu đựng</span>
+              <span class="font-tech font-bold text-lg text-[#FFE082]">Sóng cấp 9, gió cấp 12</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Khối dưới: Diptych 2 ảnh Phòng kỹ thuật công nghệ Z189 -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5 shutter-grid">
+          
+          <figure>
+            <div class="gallery-trigger overflow-hidden rounded-sm border border-[#D49B35]/50 bg-[#0E1E3B]" data-caption="Các cán bộ Phòng kỹ thuật công nghệ Z189 ứng dụng công nghệ tiên tiến trong thiết kế (Ảnh: HOÀNG TRIỀU)">
+              <img src="./public/assets/aistudio/Các cán bộ Phòng kỹ thuật công nghệ Z189 ứng dụng công nghệ tiên tiến trong thiết kế, góp phần tạo r.jpg" alt="Cán bộ Phòng kỹ thuật công nghệ Z189 ứng dụng công nghệ tiên tiến" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_10%]">
+            </div>
+          </figure>
+        <figure>
+            <div class="gallery-trigger overflow-hidden rounded-sm border border-[#D49B35]/50 bg-[#0E1E3B]" data-caption="Các cán bộ Phòng kỹ thuật công nghệ Z189 ứng dụng công nghệ tiên tiến trong thiết kế (Ảnh: HOÀNG TRIỀU)">
+              <img src="./public/assets/aistudio/Các cán bộ Phòng kỹ thuật công nghệ Z189 ứng dụng công nghệ tiên tiến trong thiết kế, góp phần tạo r (1).jpg" alt="Kỹ sư Z189 thiết kế mô hình 3D tàu chuyên dụng" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_10%]">
+            </div>
+          </figure></div>
+        <p class="mt-4 text-sm text-[#F4F5EE]/80">
+          Các cán bộ Phòng kỹ thuật công nghệ Z189 ứng dụng công nghệ tiên tiến trong thiết kế (Ảnh: HOÀNG TRIỀU)
+        </p>
+      </div>
+    </div>
+
+    <!-- Đoạn 3 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 article-prose">
+      <p>
+        Sau khoảng 20 năm tham gia thị trường xuất khẩu, Z189 đã đảm nhận những đơn hàng có yêu cầu cao hơn. Nếu những ngày đầu nhà máy chủ yếu đảm nhận gia công vỏ tàu thì nay, theo Trung tá Nguyễn Thị Minh Tuyết, Z189 đã trở thành đơn vị chủ lực đóng các dòng tàu chuyên dụng phục vụ ngành nuôi cá hồi cho Tập đoàn AKVA (Na Uy). Lợi thế cạnh tranh của nhà máy ngày càng được tạo dựng bằng trình độ chuyên môn hóa, năng lực đáp ứng các yêu cầu thiết kế của đối tác, tuân thủ tiêu chuẩn, quy chuẩn đăng kiểm quốc tế, bảo đảm chất lượng và tiến độ theo hợp đồng.
+      </p>
+    </div>
+
+    <!-- VỊ TRÍ 12: Thẻ Nền Sáng tương phản BOX 3 + Mosaic Bất đối xứng 3 ảnh Z189 -->
+    <div class="max-w-[1140px] mx-auto px-5 sm:px-6 my-10 sm:my-12 space-y-8">
+      <!-- Thẻ BOX 3 -->
+      <div class="bg-[#E2EDF4] border-l-4 border-[#D49B35] p-6 sm:p-8 rounded-sm shadow-sm">
+        <p class="box-justified text-base sm:text-lg text-[#14284B]">
+          Tại Triển lãm Quốc phòng quốc tế Việt Nam 2026, Nhà máy Z189 trưng bày mô hình nhiều sản phẩm tàu tiêu biểu như tàu tuần tra đa năng Cảnh sát biển DN-2000, tàu bệnh viện, tàu chở quân và tàu tìm kiếm cứu nạn tàu ngầm đa năng MSSARS 9316 (Yết Kiêu - 927)… Ngoài ra, còn có các dòng tàu thương mại phục vụ ngành điện gió, ngư nghiệp đã xuất khẩu sang nhiều nước và được bạn hàng tin cậy. Ở thị trường trong nước, những tàu khách cao tốc do Z189 đóng mới, trong đó có các tàu phục vụ tuyến Phú Quốc, Vũng Tàu - Côn Đảo, Cần Giờ…, cũng đã hiện diện trên nhiều tuyến biển, đảo.
+        </p>
+      </div>
+
+      <!-- Mosaic 3 ảnh bảo toàn khung ảnh đứng (lg:grid-cols-12 items-stretch) -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch shutter-grid">
+        
+        <div class="lg:col-span-5">
+          <div class="gallery-trigger h-full overflow-hidden rounded-sm border border-[#14284B]/15 bg-[#DCE7EE]" data-caption="Hoạt động sản xuất tại Nhà máy Z189 (Ảnh: HOÀNG TRIỀU)">
+            <img src="./public/assets/aistudio/Hoạt động sản xuất tại nhà máy Z189. ảnh Hoàng Triều_3.jpg" alt="Hoạt động sản xuất tự động hóa tại Nhà máy Z189" loading="lazy" decoding="async" class="w-full aspect-[3/4] lg:aspect-auto lg:h-full object-cover object-center">
+          </div>
+        </div>
+      <div class="lg:col-span-7 grid grid-cols-1 gap-5">
+          <div class="gallery-trigger overflow-hidden rounded-sm border border-[#14284B]/15 bg-[#DCE7EE]" data-caption="Hoạt động sản xuất sản phẩm kinh tế tại Nhà máy Z189 (Ảnh: HOÀNG TRIỀU)">
+            <img src="./public/assets/aistudio/Hoạt động sản xuất sản phẩm kinh tế tại nhà máy Z189. ảnh Hoàng Triều.jpg" alt="Hoạt động sản xuất sản phẩm kinh tế tại Nhà máy Z189" loading="lazy" decoding="async" class="w-full aspect-[16/10] object-cover object-[50%_20%]">
+          </div>
+          <div class="gallery-trigger overflow-hidden rounded-sm border border-[#14284B]/15 bg-[#DCE7EE]" data-caption="Hoạt động sản xuất tại Nhà máy Z189 (Ảnh: HOÀNG TRIỀU)">
+            <img src="./public/assets/aistudio/Hoạt động sản xuất tại Nhà máy Z189. Ảnh HOÀNG TRIỀU_6.jpg" alt="Kiểm tra kỹ thuật sản xuất tại Nhà máy Z189" loading="lazy" decoding="async" class="w-full aspect-[16/10] object-cover object-[50%_20%]">
+          </div>
+        </div></div>
+      <p class="text-sm text-[#334155]">
+        Hoạt động sản xuất tàu chuyên dụng và sản phẩm kinh tế xuất khẩu tại Nhà máy Z189 (Ảnh: HOÀNG TRIỀU)
+      </p>
+    </div>
+
+    <!-- Đoạn 4 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 article-prose">
+      <p>
+        Tại Nhà máy Z173, Đại tá Trần Thế Sơn cho biết, đơn vị cũng là một trong những nhà máy đóng tàu quân đội sớm tham gia thị trường xuất khẩu sang châu Âu. Trong giai đoạn 2006-2016, Z173 đã xuất khẩu 12 chiếc tàu sang thị trường này, gồm 4 chiếc có trọng tải 3.300 DWT và 8 chiếc có trọng tải 2.600 DWT. Việc đáp ứng những tiêu chuẩn cao của thị trường châu Âu đã thúc đẩy nhà máy chuẩn hóa công tác quản trị, nâng cao tác phong công nghiệp và tay nghề của đội ngũ lính thợ. Các đơn hàng kinh tế còn giúp duy trì đội ngũ kỹ sư, công nhân lành nghề, khai thác hiệu quả hệ thống máy móc, thiết bị, tạo nguồn lực tái đầu tư phục vụ nhiệm vụ đóng tàu quân sự.
+      </p>
+    </div>
+
+    <!-- VỊ TRÍ 13: SÂN KHẤU ẢNH CHỦ LỰC FULL-BLEED + THANH 7 THUMBNAIL TƯƠNG TÁC (7 ảnh Z173 xuất khẩu & bảo trì) -->
+    <div id="z173-stage-wrapper" class="w-full max-w-none px-0 my-12 sm:my-16 space-y-3 shutter-grid">
+      <!-- Khung ảnh chủ lực phía trên -->
+      
+
+      <!-- Thanh 7 Thumbnail tương tác (gắn .gallery-trigger để đủ 44 ảnh trong Lightbox tổng) -->
+      <div class="relative overflow-hidden border-y border-[#14284B]/20 bg-[#DCE7EE] shadow-md">
+        <div id="stage-main-trigger" class="cursor-zoom-in">
+          <img id="stage-main-img" src="./public/assets/aistudio/Z173, Công ty TNHH Một thành viên Đóng tàu Hồng Hà. ẢNH HOÀNG TRIỀU_7.jpg" alt="Z173 - Công ty TNHH Một thành viên Đóng tàu Hồng Hà" loading="lazy" decoding="async" class="w-full h-[54vh] sm:h-[62vh] lg:h-[72vh] lg:min-h-[540px] lg:max-h-[820px] object-cover object-[50%_20%] transition-opacity duration-300">
+        </div>
+
+        <button id="stage-prev" type="button" aria-label="Ảnh trước trong bộ" class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-10 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#14284B]/85 text-[#F4F5EE] border border-[#D49B35]/60 flex items-center justify-center hover:bg-[#D49B35] hover:text-[#14284B] transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-left" class="lucide lucide-chevron-left w-5 h-5"><path d="m15 18-6-6 6-6"></path></svg>
+        </button>
+        <button id="stage-next" type="button" aria-label="Ảnh tiếp theo trong bộ" class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-10 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#14284B]/85 text-[#F4F5EE] border border-[#D49B35]/60 flex items-center justify-center hover:bg-[#D49B35] hover:text-[#14284B] transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right" class="lucide lucide-chevron-right w-5 h-5"><path d="m9 18 6-6-6-6"></path></svg>
+        </button>
+
+        <div class="bg-[#14284B] text-[#F4F5EE]">
+          <div class="max-w-[1360px] mx-auto px-5 sm:px-8 py-3.5 flex flex-wrap items-center justify-between gap-2">
+            <p id="stage-caption" class="text-xs sm:text-sm text-[#F4F5EE]/95">
+              Z173, Công ty TNHH Một thành viên Đóng tàu Hồng Hà (Ảnh: HOÀNG TRIỀU)
+            </p>
+            <span id="stage-counter" class="font-tech text-xs font-bold tracking-widest text-[#FFE082] tabular-nums">01 / 07</span>
+          </div>
+        </div>
+      </div>
+    <div class="w-full px-3 sm:px-5 lg:px-6 flex lg:grid lg:grid-cols-7 gap-3 overflow-x-auto no-scrollbar pb-1">
+        <button type="button" class="stage-thumb gallery-trigger shrink-0 w-28 sm:w-32 lg:w-auto overflow-hidden rounded-sm border-2 border-[#D49B35] bg-[#DCE7EE] focus:outline-none" data-stage-index="0" data-caption="Z173, Công ty TNHH Một thành viên Đóng tàu Hồng Hà (Ảnh: HOÀNG TRIỀU)">
+          <img src="./public/assets/aistudio/Z173, Công ty TNHH Một thành viên Đóng tàu Hồng Hà. ẢNH HOÀNG TRIỀU_7.jpg" alt="Z173, Công ty TNHH Một thành viên Đóng tàu Hồng Hà" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+        </button>
+        <button type="button" class="stage-thumb gallery-trigger shrink-0 w-28 sm:w-32 lg:w-auto overflow-hidden rounded-sm border-2 border-transparent opacity-70 hover:opacity-100 bg-[#DCE7EE] focus:outline-none" data-stage-index="1" data-caption="Toàn cảnh Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)">
+          <img src="./public/assets/aistudio/Toàn cảnh nhà máy Z173. Ảnh HOÀNG TRIỀU_3.jpg" alt="Toàn cảnh Nhà máy Z173 (3)" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+        </button>
+        <button type="button" class="stage-thumb gallery-trigger shrink-0 w-28 sm:w-32 lg:w-auto overflow-hidden rounded-sm border-2 border-transparent opacity-70 hover:opacity-100 bg-[#DCE7EE] focus:outline-none" data-stage-index="2" data-caption="Toàn cảnh Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)">
+          <img src="./public/assets/aistudio/Toàn cảnh nhà máy Z173. Ảnh HOÀNG TRIỀU_5.jpg" alt="Toàn cảnh Nhà máy Z173 (5)" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+        </button>
+        <button type="button" class="stage-thumb gallery-trigger shrink-0 w-28 sm:w-32 lg:w-auto overflow-hidden rounded-sm border-2 border-transparent opacity-70 hover:opacity-100 bg-[#DCE7EE] focus:outline-none" data-stage-index="3" data-caption="Toàn cảnh Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)">
+          <img src="./public/assets/aistudio/Toàn cảnh nhà máy Z173. Ảnh HOÀNG TRIỀU_11.jpg" alt="Toàn cảnh Nhà máy Z173 (11)" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+        </button>
+        <button type="button" class="stage-thumb gallery-trigger shrink-0 w-28 sm:w-32 lg:w-auto overflow-hidden rounded-sm border-2 border-transparent opacity-70 hover:opacity-100 bg-[#DCE7EE] focus:outline-none" data-stage-index="4" data-caption="Các hoạt động sửa chữa, bảo trì tại Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)">
+          <img src="./public/assets/aistudio/Các hoạt động sữa chữa, bảo trì tại Nhà máy Z173. Ảnh HOÀNG TRIỀU_2.jpg" alt="Các hoạt động sửa chữa, bảo trì tại Nhà máy Z173 (2)" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+        </button>
+        <button type="button" class="stage-thumb gallery-trigger shrink-0 w-28 sm:w-32 lg:w-auto overflow-hidden rounded-sm border-2 border-transparent opacity-70 hover:opacity-100 bg-[#DCE7EE] focus:outline-none" data-stage-index="5" data-caption="Các hoạt động sửa chữa, bảo trì tại Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)">
+          <img src="./public/assets/aistudio/Các hoạt động sữa chữa, bảo trì tại Nhà máy Z173. Ảnh HOÀNG TRIỀU_6.jpg" alt="Các hoạt động sửa chữa, bảo trì tại Nhà máy Z173 (6)" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+        </button>
+        <button type="button" class="stage-thumb gallery-trigger shrink-0 w-28 sm:w-32 lg:w-auto overflow-hidden rounded-sm border-2 border-transparent opacity-70 hover:opacity-100 bg-[#DCE7EE] focus:outline-none" data-stage-index="6" data-caption="Các hoạt động sửa chữa, bảo trì tại Nhà máy Z173 (Ảnh: HOÀNG TRIỀU)">
+          <img src="./public/assets/aistudio/Các hoạt động sữa chữa, bảo trì tại Nhà máy Z173. Ảnh HOÀNG TRIỀU_7.jpg" alt="Các hoạt động sửa chữa, bảo trì tại Nhà máy Z173 (7)" loading="lazy" decoding="async" class="w-full aspect-[3/2] object-cover object-[50%_20%]">
+        </button>
+      </div></div>
+
+    <!-- Đoạn 5 -->
+    <div class="max-w-[700px] mx-auto px-5 sm:px-0 article-prose">
+      <p>
+        Với Trung tá Nguyễn Thị Minh Tuyết và những người lính thợ Z189, mỗi con tàu thương mại bàn giao cho khách hàng quốc tế đều mang theo niềm tự hào về nghề. “Chúng tôi đã tận dụng tối đa công suất dây chuyền sản xuất quốc phòng để đóng tàu thương mại xuất khẩu, đóng góp vào phát triển kinh tế đất nước, đồng thời luôn sẵn sàng chuyển trạng thái thực hiện nhiệm vụ bảo vệ Tổ quốc khi cần”, chị Tuyết chia sẻ.
+      </p>
+    </div>
+
+    <!-- VỊ TRÍ 14: Pull-quote Nhân vật 2 cột + ★ NỀN NHẤN ĐẶC BIỆT 4 (BOX 4) -->
+    <div class="max-w-[1060px] mx-auto px-5 sm:px-6 mt-12 space-y-12">
+      <!-- Ảnh nhân vật & chú thích (không lặp lại câu trích trong bài) -->
+      <figure class="max-w-[820px] mx-auto shutter-grid">
+        
+        <div class="gallery-trigger overflow-hidden rounded-sm border border-[#14284B]/15 shadow-md bg-[#CFE0EB]" data-caption="Trung tá Nguyễn Thị Minh Tuyết, Phó Trưởng phòng Kế hoạch sản xuất Nhà máy Z189 (Ảnh: HOÀNG TRIỀU)">
+          <img src="./public/assets/aistudio/Trung tá Nguyễn Thị Minh Tuyết, Phó Trưởng phòng Kế hoạch sản xuất Nhà máy Z189. ẢNH HOÀNG TRIỀU.jpg" alt="Trung tá Nguyễn Thị Minh Tuyết, Phó Trưởng phòng Kế hoạch sản xuất Nhà máy Z189" loading="lazy" decoding="async" class="w-full aspect-[4/3] object-cover object-[35%_15%]">
+        </div><figcaption class="mt-3 text-sm text-[#334155]">
+          Trung tá Nguyễn Thị Minh Tuyết, Phó Trưởng phòng Kế hoạch sản xuất Nhà máy Z189 (Ảnh: HOÀNG TRIỀU)
+        </figcaption>
+      </figure>
+
+      <!-- ★ NỀN NHẤN ĐẶC BIỆT 4 (BOX 4 — Khối kết màn loạt 5 bài) -->
+      <div class="bg-[#14284B] text-[#F4F5EE] nautical-grid-dark border-t-[3px] border-[#D49B35] p-6 sm:p-9 rounded-sm shadow-lg">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8">
+            <p class="box-justified text-base sm:text-lg text-[#F4F5EE]">
+              Bên cạnh nhiệm vụ sản xuất quốc phòng, nhiều nhà máy thuộc Tổng cục Công nghiệp Quốc phòng đã khẳng định năng lực cạnh tranh trên thị trường quốc tế. Các sản phẩm cơ khí chính xác, tàu chuyên dụng, thiết bị công nghiệp, sản phẩm phòng cháy, chữa cháy… do các nhà máy Z111, Z131, Z173, Z189… sản xuất đã tiếp cận nhiều thị trường có yêu cầu khắt khe về công nghệ và chất lượng. Riêng Nhà máy Z176, đơn vị nhiều năm dẫn đầu Tổng cục Công nghiệp Quốc phòng về sản xuất kinh tế xuất khẩu, đã đưa sản phẩm đến 31 quốc gia. Hoạt động xuất khẩu tạo thêm nguồn lực tái đầu tư, hiện đại hóa dây chuyền sản xuất, duy trì đội ngũ nhân lực chất lượng cao và nâng cao năng lực công nghệ của ngành công nghiệp quốc phòng.
+            </p>
+          </div>
+          <div class="lg:col-span-4 bg-[#1D3866] border border-[#D49B35]/45 p-6 rounded-sm text-center">
+            <div class="font-tech text-xs uppercase tracking-[0.18em] text-[#F3DFB0] mb-2">
+              NHÀ MÁY Z176 XUẤT KHẨU ĐẾN
+            </div>
+            <div class="font-tech font-bold text-4xl sm:text-5xl text-[#FFE082] tabular-nums">
+              <span class="counter-up" data-target="31">31</span> <br> quốc gia
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- LIGHTBOX LƯỚT LIÊN TỤC ẢNH THÂN BÀI (ĐỘNG THEO DOM)                   -->
+  <!-- ===================================================================== -->
+  <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true" aria-label="Trình xem ảnh phóng sự">
+    <button id="lightbox-close" type="button" aria-label="Đóng trình xem ảnh" class="absolute top-4 right-4 sm:top-6 sm:right-6 z-20 w-10 h-10 rounded-full bg-[#1D3866] text-[#F4F5EE] border border-[#D49B35]/50 flex items-center justify-center hover:bg-[#D49B35] hover:text-[#14284B] transition-colors">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+    </button>
+
+    <button id="lightbox-prev" type="button" aria-label="Ảnh trước" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-[#1D3866]/90 text-[#F4F5EE] border border-[#D49B35]/50 flex items-center justify-center hover:bg-[#D49B35] hover:text-[#14284B] transition-colors">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-left" class="lucide lucide-chevron-left w-6 h-6"><path d="m15 18-6-6 6-6"></path></svg>
+    </button>
+
+    <button id="lightbox-next" type="button" aria-label="Ảnh tiếp theo" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-[#1D3866]/90 text-[#F4F5EE] border border-[#D49B35]/50 flex items-center justify-center hover:bg-[#D49B35] hover:text-[#14284B] transition-colors">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right" class="lucide lucide-chevron-right w-6 h-6"><path d="m9 18 6-6-6-6"></path></svg>
+    </button>
+
+    <div class="relative z-10 max-w-5xl w-full flex flex-col items-center">
+      <img id="lightbox-img" src alt class="max-h-[78vh] w-auto max-w-full object-contain rounded-sm border border-[#D49B35]/60 shadow-2xl">
+      <div class="mt-4 flex flex-col sm:flex-row items-center justify-between gap-2 w-full max-w-3xl text-[#F4F5EE] px-2">
+        <p id="lightbox-caption" class="text-sm sm:text-base text-center sm:text-left text-[#F4F5EE]/95"></p>
+        <span id="lightbox-counter" class="font-tech text-xs sm:text-sm tracking-widest text-[#FFE082] shrink-0 tabular-nums"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- VANILLA JS: GSAP + SCROLLTRIGGER, ACCORDION, REEL, STAGE, LIGHTBOX    -->
+  <!-- ===================================================================== -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      // -------------------------------------------------------------------
+      // 1. VỊ TRÍ 4: Interactive Accordion Strip (Desktop hover/focus)
+      // -------------------------------------------------------------------
+      const accordionPanels = Array.from(document.querySelectorAll('.accordion-panel'));
+      accordionPanels.forEach((panel) => {
+        const activate = () => {
+          accordionPanels.forEach((p) => {
+            p.classList.remove('flex-[3.8]');
+            p.classList.add('flex-1');
+          });
+          panel.classList.remove('flex-1');
+          panel.classList.add('flex-[3.8]');
+        };
+        panel.addEventListener('mouseenter', activate);
+        panel.addEventListener('focus', activate);
+      });
+
+      // -------------------------------------------------------------------
+      // 2. VỊ TRÍ 6: Horizontal Shipyard Reel (Desktop + Mobile Snap & Drag)
+      // -------------------------------------------------------------------
+      const reelViewport = document.getElementById('shipyard-reel-viewport');
+      const reelTrack = document.getElementById('shipyard-reel-track');
+      const reelBar = document.getElementById('reel-progress-bar');
+      const reelPrev = document.getElementById('reel-prev');
+      const reelNext = document.getElementById('reel-next');
+      let suppressReelClick = false;
+
+      function updateReelProgress(ratio) {
+        const reelTotal = reelTrack ? Math.max(1, reelTrack.children.length) : 1;
+        const clamped = Math.max(0, Math.min(1, ratio));
+        const idx = Math.min(reelTotal, Math.max(1, Math.round(clamped * (reelTotal - 1)) + 1));
+        if (reelBar) reelBar.style.width = `${(idx / reelTotal) * 100}%`;
+      }
+
+      if (reelViewport && reelTrack) {
+        reelViewport.addEventListener('scroll', () => {
+          const maxScroll = reelViewport.scrollWidth - reelViewport.clientWidth;
+          if (maxScroll > 0) updateReelProgress(reelViewport.scrollLeft / maxScroll);
+        }, { passive: true });
+
+        if (reelPrev) {
+          reelPrev.addEventListener('click', () => {
+            const step = Math.max(300, reelViewport.clientWidth * 0.55);
+            reelViewport.scrollBy({ left: -step, behavior: 'smooth' });
+          });
+        }
+        if (reelNext) {
+          reelNext.addEventListener('click', () => {
+            const step = Math.max(300, reelViewport.clientWidth * 0.55);
+            reelViewport.scrollBy({ left: step, behavior: 'smooth' });
+          });
+        }
+
+        // Mouse drag-to-scroll on Desktop (instant, no scroll-smooth/snap lag)
+        let isDragging = false;
+        let dragStartX = 0;
+        let dragStartScrollLeft = 0;
+
+        reelViewport.addEventListener('mousedown', (e) => {
+          if (e.button !== 0) return;
+          isDragging = true;
+          suppressReelClick = false;
+          dragStartX = e.pageX - reelViewport.offsetLeft;
+          dragStartScrollLeft = reelViewport.scrollLeft;
+        });
+
+        window.addEventListener('mousemove', (e) => {
+          if (!isDragging) return;
+          const x = e.pageX - reelViewport.offsetLeft;
+          const delta = x - dragStartX;
+          if (Math.abs(delta) > 6) {
+            suppressReelClick = true;
+            e.preventDefault();
+            reelViewport.scrollLeft = dragStartScrollLeft - delta;
+          }
+        });
+
+        window.addEventListener('mouseup', () => {
+          if (!isDragging) return;
+          isDragging = false;
+          setTimeout(() => { suppressReelClick = false; }, 60);
+        });
+
+        reelViewport.addEventListener('mouseleave', () => {
+          isDragging = false;
+        });
+
+        // Support Shift + Mouse Wheel horizontal scroll without blocking normal vertical page scroll
+        reelViewport.addEventListener('wheel', (e) => {
+          if (e.shiftKey && Math.abs(e.deltaY) > 0) {
+            e.preventDefault();
+            reelViewport.scrollLeft += e.deltaY;
+          }
+        }, { passive: false });
+      }
+
+      // -------------------------------------------------------------------
+      // 3. GSAP + ScrollTrigger (5 Scrollytelling Effects, gsap.matchMedia Safe)
+      // -------------------------------------------------------------------
+      const readingProgress = document.getElementById('reading-progress');
+      const isInIframe = window.self !== window.top;
+      if (readingProgress && isInIframe) {
+        readingProgress.style.display = 'none';
+      }
+
+      if (window.gsap && window.ScrollTrigger && !prefersReducedMotion) {
+        gsap.registerPlugin(ScrollTrigger);
+
+        // 1. Reading Progress Bar (standalone viewing)
+        if (readingProgress && !isInIframe) {
+          gsap.to(readingProgress, {
+            scaleX: 1,
+            ease: 'none',
+            scrollTrigger: {
+              trigger: document.body,
+              start: 'top top',
+              end: 'bottom bottom',
+              scrub: true,
+            },
+          });
+        }
+
+        // 2. Stagger Editorial Reveal (.shutter-grid children)
+        document.querySelectorAll('.shutter-grid').forEach((grid) => {
+          const items = grid.querySelectorAll(':scope > figure, :scope > .accordion-panel, :scope > .gallery-proxy, :scope > div');
+          const targets = items.length ? items : [grid];
+          gsap.fromTo(
+            targets,
+            { y: 36, scale: 0.97 },
+            {
+              y: 0,
+              scale: 1,
+              duration: 0.75,
+              stagger: 0.1,
+              ease: 'power3.out',
+              clearProps: 'transform',
+              scrollTrigger: {
+                trigger: grid,
+                start: 'top 86%',
+                once: true,
+              },
+            }
+          );
+        });
+
+        // 3. Scrub Zoom-out on full-bleed overflow images (Vị trí 1 & Vị trí 10)
+        document.querySelectorAll('.scrub-zoom').forEach((img) => {
+          gsap.fromTo(
+            img,
+            { scale: 1.07 },
+            {
+              scale: 1,
+              ease: 'none',
+              scrollTrigger: {
+                trigger: img,
+                start: 'top bottom',
+                end: 'bottom top',
+                scrub: 0.8,
+              },
+            }
+          );
+        });
+
+        // 5. Hero Stagger Parallax (Desktop >= 1024px via gsap.matchMedia)
+        const mm = gsap.matchMedia();
+        mm.add('(min-width: 1024px)', () => {
+          document.querySelectorAll('.hero-parallax').forEach((el) => {
+            const speed = parseFloat(el.dataset.speed || '0.05');
+            gsap.to(el, {
+              yPercent: -speed * 180,
+              ease: 'none',
+              scrollTrigger: {
+                trigger: '#hero-section',
+                start: 'top top',
+                end: 'bottom top',
+                scrub: true,
+              },
+            });
+          });
+        });
+
+        // Chapter H2 dual-bar underline reveal
+        document.querySelectorAll('.chapter-underline').forEach((el) => {
+          gsap.fromTo(
+            el,
+            { scaleX: 0 },
+            {
+              scaleX: 1,
+              duration: 0.75,
+              ease: 'power2.out',
+              clearProps: 'transform',
+              scrollTrigger: {
+                trigger: el,
+                start: 'top 88%',
+                once: true,
+              },
+            }
+          );
+        });
+
+        // Counter Up animations
+        document.querySelectorAll('.counter-up').forEach((el) => {
+          const target = parseInt(el.dataset.target || '0', 10);
+          const useVi = el.dataset.format === 'vi';
+          const obj = { val: 0 };
+
+          ScrollTrigger.create({
+            trigger: el,
+            start: 'top 90%',
+            once: true,
+            onEnter: () => {
+              gsap.to(obj, {
+                val: target,
+                duration: 1.2,
+                ease: 'power2.out',
+                onUpdate: () => {
+                  const rounded = Math.round(obj.val);
+                  el.textContent = useVi ? rounded.toLocaleString('vi-VN') : String(rounded);
+                },
+              });
+            },
+          });
+        });
+
+        // Refresh ScrollTrigger on window load and lazy image loads
+        let refreshTimer = null;
+        const scheduleRefresh = () => {
+          clearTimeout(refreshTimer);
+          refreshTimer = setTimeout(() => ScrollTrigger.refresh(), 120);
+        };
+        window.addEventListener('load', () => ScrollTrigger.refresh());
+        document.querySelectorAll('img').forEach((img) => {
+          if (!img.complete) {
+            img.addEventListener('load', scheduleRefresh, { once: true });
+          }
+        });
+      }
+
+      // -------------------------------------------------------------------
+      // 4. LIGHTBOX 44 ẢNH THÂN BÀI + PROXY + VỊ TRÍ 13 STAGE SWITCHER
+      // -------------------------------------------------------------------
+      const triggers = Array.from(document.querySelectorAll('.gallery-trigger'));
+      const modal = document.getElementById('lightbox-modal');
+      const modalImg = document.getElementById('lightbox-img');
+      const modalCaption = document.getElementById('lightbox-caption');
+      const modalCounter = document.getElementById('lightbox-counter');
+      const btnClose = document.getElementById('lightbox-close');
+      const btnPrev = document.getElementById('lightbox-prev');
+      const btnNext = document.getElementById('lightbox-next');
+
+      let currentIndex = 0;
+      let touchStartX = 0;
+
+      function updateLightbox(index) {
+        if (!triggers.length || !modalImg) return;
+        currentIndex = (index + triggers.length) % triggers.length;
+        const item = triggers[currentIndex];
+        const img = item ? item.querySelector('img') : null;
+        if (img) {
+          modalImg.src = img.currentSrc || img.src;
+          modalImg.alt = img.alt || '';
+        }
+        if (modalCaption) modalCaption.textContent = (item && item.dataset.caption) || (img ? img.alt : '');
+        if (modalCounter) modalCounter.textContent = `${currentIndex + 1} / ${triggers.length}`;
+      }
+
+      function openLightbox(index) {
+        if (!modal || !triggers.length) return;
+        updateLightbox(index);
+        const inIframe = window.self !== window.top;
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        if (inIframe) {
+          modal.classList.remove('items-center');
+          modal.classList.add('items-start');
+          modal.style.paddingTop = `${Math.max(24, window.scrollY + 40)}px`;
+        } else {
+          modal.classList.remove('items-start');
+          modal.classList.add('items-center');
+          modal.style.paddingTop = '';
+        }
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closeLightbox() {
+        if (!modal) return;
+        modal.classList.add('hidden');
+        modal.classList.remove('flex', 'items-start');
+        modal.classList.add('items-center');
+        modal.style.paddingTop = '';
+        document.body.style.overflow = '';
+      }
+
+      // Vị trí 13 Stage state
+      const stageThumbs = Array.from(document.querySelectorAll('.stage-thumb'));
+      const stageMainImg = document.getElementById('stage-main-img');
+      const stageCaption = document.getElementById('stage-caption');
+      const stageCounter = document.getElementById('stage-counter');
+      const stageMainTrigger = document.getElementById('stage-main-trigger');
+      const stagePrev = document.getElementById('stage-prev');
+      const stageNext = document.getElementById('stage-next');
+      let activeStageIdx = 0;
+
+      function setStage(idx) {
+        if (!stageThumbs.length || !stageMainImg) return;
+        activeStageIdx = (idx + stageThumbs.length) % stageThumbs.length;
+        const thumb = stageThumbs[activeStageIdx];
+        const thumbImg = thumb ? thumb.querySelector('img') : null;
+        if (thumbImg) {
+          stageMainImg.src = thumbImg.currentSrc || thumbImg.src;
+          stageMainImg.alt = thumbImg.alt || '';
+        }
+        if (stageCaption) stageCaption.textContent = (thumb && thumb.dataset.caption) || '';
+        if (stageCounter) stageCounter.textContent = `${String(activeStageIdx + 1).padStart(2, '0')} / ${String(stageThumbs.length).padStart(2, '0')}`;
+
+        stageThumbs.forEach((t, i) => {
+          if (i === activeStageIdx) {
+            t.classList.remove('border-transparent', 'opacity-70');
+            t.classList.add('border-[#D49B35]', 'opacity-100');
+          } else {
+            t.classList.remove('border-[#D49B35]', 'opacity-100');
+            t.classList.add('border-transparent', 'opacity-70');
+          }
+        });
+      }
+
+      if (stagePrev) stagePrev.addEventListener('click', () => setStage(activeStageIdx - 1));
+      if (stageNext) stageNext.addEventListener('click', () => setStage(activeStageIdx + 1));
+      if (stageMainTrigger) {
+        stageMainTrigger.addEventListener('click', () => {
+          const targetThumb = stageThumbs[activeStageIdx];
+          const globalIdx = targetThumb ? triggers.indexOf(targetThumb) : -1;
+          if (globalIdx !== -1) openLightbox(globalIdx);
+        });
+      }
+
+      // Bind triggers (stage thumbnails switch stage on click; all others open Lightbox)
+      triggers.forEach((trigger, idx) => {
+        if (trigger.classList.contains('stage-thumb')) {
+          trigger.addEventListener('click', () => {
+            const sIdx = parseInt(trigger.dataset.stageIndex || '0', 10);
+            setStage(sIdx);
+          });
+        } else {
+          trigger.addEventListener('click', (e) => {
+            if (suppressReelClick && trigger.closest('#shipyard-reel-viewport')) {
+              e.preventDefault();
+              return;
+            }
+            openLightbox(idx);
+          });
+        }
+      });
+
+      // Mobile proxy cards in Vị trí 4
+      document.querySelectorAll('[data-accordion-proxy]').forEach((proxy) => {
+        proxy.addEventListener('click', () => {
+          const pIdx = parseInt(proxy.dataset.accordionProxy || '0', 10);
+          const targetPanel = accordionPanels[pIdx];
+          const globalIdx = targetPanel ? triggers.indexOf(targetPanel) : -1;
+          if (globalIdx !== -1) openLightbox(globalIdx);
+        });
+      });
+
+      if (btnClose) btnClose.addEventListener('click', closeLightbox);
+      if (btnPrev) btnPrev.addEventListener('click', () => updateLightbox(currentIndex - 1));
+      if (btnNext) btnNext.addEventListener('click', () => updateLightbox(currentIndex + 1));
+
+      if (modal) {
+        modal.addEventListener('click', (e) => {
+          if (e.target === modal) closeLightbox();
+        });
+
+        document.addEventListener('keydown', (e) => {
+          if (modal.classList.contains('hidden')) return;
+          if (e.key === 'Escape') closeLightbox();
+          if (e.key === 'ArrowLeft') updateLightbox(currentIndex - 1);
+          if (e.key === 'ArrowRight') updateLightbox(currentIndex + 1);
+        });
+
+        modal.addEventListener('touchstart', (e) => {
+          if (e.changedTouches && e.changedTouches[0]) {
+            touchStartX = e.changedTouches[0].screenX;
+          }
+        }, { passive: true });
+
+        modal.addEventListener('touchend', (e) => {
+          if (!e.changedTouches || !e.changedTouches[0]) return;
+          const diff = e.changedTouches[0].screenX - touchStartX;
+          if (Math.abs(diff) > 45) {
+            if (diff > 0) updateLightbox(currentIndex - 1);
+            else updateLightbox(currentIndex + 1);
+          }
+        }, { passive: true });
+      }
+    });
+  </script>
+</body></html>

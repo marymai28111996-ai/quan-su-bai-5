@@ -1,0 +1,6 @@
+{
+  "name": "Bài 5: “May đo” những pháo đài trên biển",
+  "description": "Những con tàu do đội ngũ cán bộ, kỹ sư, công nhân quốc phòng Việt Nam thiết kế, chế tạo không chỉ góp sức canh trời giữ biển của Tổ quốc mà còn góp phần làm giàu cho đất nước.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
