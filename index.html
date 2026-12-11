@@ -1138,19 +1138,19 @@
   <!-- LIGHTBOX LƯỚT LIÊN TỤC ẢNH THÂN BÀI (ĐỘNG THEO DOM)                   -->
   <!-- ===================================================================== -->
   <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true" aria-label="Trình xem ảnh phóng sự">
-    <button id="lightbox-close" type="button" aria-label="Đóng trình xem ảnh" class="absolute top-4 right-4 sm:top-6 sm:right-6 z-20 w-10 h-10 rounded-full bg-[#1D3866] text-[#F4F5EE] border border-[#D49B35]/50 flex items-center justify-center hover:bg-[#D49B35] hover:text-[#14284B] transition-colors">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
-    </button>
+    <div id="lightbox-stage" class="relative z-10 max-w-5xl w-full flex flex-col items-center justify-center">
+      <button id="lightbox-close" type="button" aria-label="Đóng trình xem ảnh" class="fixed top-4 right-4 sm:top-6 sm:right-6 z-20 w-10 h-10 rounded-full bg-[#1D3866] text-[#F4F5EE] border border-[#D49B35]/50 flex items-center justify-center hover:bg-[#D49B35] hover:text-[#14284B] transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="x" class="lucide lucide-x w-5 h-5"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg>
+      </button>
 
-    <button id="lightbox-prev" type="button" aria-label="Ảnh trước" class="absolute left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-[#1D3866]/90 text-[#F4F5EE] border border-[#D49B35]/50 flex items-center justify-center hover:bg-[#D49B35] hover:text-[#14284B] transition-colors">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-left" class="lucide lucide-chevron-left w-6 h-6"><path d="m15 18-6-6 6-6"></path></svg>
-    </button>
+      <button id="lightbox-prev" type="button" aria-label="Ảnh trước" class="fixed left-3 sm:left-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-[#1D3866]/90 text-[#F4F5EE] border border-[#D49B35]/50 flex items-center justify-center hover:bg-[#D49B35] hover:text-[#14284B] transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-left" class="lucide lucide-chevron-left w-6 h-6"><path d="m15 18-6-6 6-6"></path></svg>
+      </button>
 
-    <button id="lightbox-next" type="button" aria-label="Ảnh tiếp theo" class="absolute right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-[#1D3866]/90 text-[#F4F5EE] border border-[#D49B35]/50 flex items-center justify-center hover:bg-[#D49B35] hover:text-[#14284B] transition-colors">
-      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right" class="lucide lucide-chevron-right w-6 h-6"><path d="m9 18 6-6-6-6"></path></svg>
-    </button>
+      <button id="lightbox-next" type="button" aria-label="Ảnh tiếp theo" class="fixed right-3 sm:right-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 rounded-full bg-[#1D3866]/90 text-[#F4F5EE] border border-[#D49B35]/50 flex items-center justify-center hover:bg-[#D49B35] hover:text-[#14284B] transition-colors">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="chevron-right" class="lucide lucide-chevron-right w-6 h-6"><path d="m9 18 6-6-6-6"></path></svg>
+      </button>
 
-    <div class="relative z-10 max-w-5xl w-full flex flex-col items-center">
       <img id="lightbox-img" src alt class="max-h-[78vh] w-auto max-w-full object-contain rounded-sm border border-[#D49B35]/60 shadow-2xl">
       <div class="mt-4 flex flex-col sm:flex-row items-center justify-between gap-2 w-full max-w-3xl text-[#F4F5EE] px-2">
         <p id="lightbox-caption" class="text-sm sm:text-base text-center sm:text-left text-[#F4F5EE]/95"></p>
@@ -1409,6 +1409,7 @@
       // -------------------------------------------------------------------
       const triggers = Array.from(document.querySelectorAll('.gallery-trigger'));
       const modal = document.getElementById('lightbox-modal');
+      const modalStage = document.getElementById('lightbox-stage');
       const modalImg = document.getElementById('lightbox-img');
       const modalCaption = document.getElementById('lightbox-caption');
       const modalCounter = document.getElementById('lightbox-counter');
@@ -1419,33 +1420,89 @@
       let currentIndex = 0;
       let touchStartX = 0;
 
+      function setModalControlsMode(stretchedMode) {
+        [btnClose, btnPrev, btnNext].forEach((btn) => {
+          if (!btn) return;
+          if (stretchedMode) {
+            btn.classList.remove('fixed');
+            btn.classList.add('absolute');
+          } else {
+            btn.classList.remove('absolute');
+            btn.classList.add('fixed');
+          }
+        });
+      }
+
+      function applyStretchedPosition(topPx, viewH) {
+        if (!modal || !modalStage || !modalImg) return;
+        const safeH = Math.max(360, viewH || 760);
+        const maxTop = Math.max(0, window.innerHeight - safeH);
+        const clampedTop = Math.max(0, Math.min(maxTop, topPx));
+        modal.classList.remove('items-center');
+        modal.classList.add('items-start');
+        modal.style.paddingTop = '0px';
+        modalStage.style.marginTop = `${clampedTop}px`;
+        modalStage.style.minHeight = `${safeH}px`;
+        modalImg.style.maxHeight = `${Math.round(safeH * 0.76)}px`;
+        setModalControlsMode(true);
+      }
+
+      function resetViewportPosition() {
+        if (!modal || !modalStage || !modalImg) return;
+        modal.classList.remove('items-start');
+        modal.classList.add('items-center');
+        modal.style.paddingTop = '';
+        modalStage.style.marginTop = '';
+        modalStage.style.minHeight = '';
+        modalImg.style.maxHeight = '';
+        setModalControlsMode(false);
+      }
+
       function updateLightbox(index) {
         if (!triggers.length || !modalImg) return;
         currentIndex = (index + triggers.length) % triggers.length;
         const item = triggers[currentIndex];
         const img = item ? item.querySelector('img') : null;
         if (img) {
-          modalImg.src = img.currentSrc || img.src;
+          modalImg.src = img.currentSrc || img.getAttribute('src') || img.src;
           modalImg.alt = img.alt || '';
         }
         if (modalCaption) modalCaption.textContent = (item && item.dataset.caption) || (img ? img.alt : '');
         if (modalCounter) modalCounter.textContent = `${currentIndex + 1} / ${triggers.length}`;
       }
 
-      function openLightbox(index) {
+      function openLightbox(index, anchorEl) {
         if (!modal || !triggers.length) return;
+        const triggerEl = anchorEl || triggers[(index + triggers.length) % triggers.length];
+        const triggerRect = triggerEl ? triggerEl.getBoundingClientRect() : null;
         updateLightbox(index);
-        const inIframe = window.self !== window.top;
+
         modal.classList.remove('hidden');
         modal.classList.add('flex');
-        if (inIframe) {
-          modal.classList.remove('items-center');
-          modal.classList.add('items-start');
-          modal.style.paddingTop = `${Math.max(24, window.scrollY + 40)}px`;
+
+        const isStretchedIframe =
+          window.self !== window.top &&
+          window.scrollY === 0 &&
+          window.innerHeight > 1400 &&
+          document.documentElement.scrollHeight <= window.innerHeight + 80;
+
+        if (isStretchedIframe) {
+          const fallbackH = Math.min(820, window.screen ? Math.round(window.screen.availHeight * 0.85) : 760);
+          const fallbackTop = triggerRect
+            ? triggerRect.top + triggerRect.height / 2 - fallbackH / 2
+            : 40;
+          applyStretchedPosition(fallbackTop, fallbackH);
+
+          if (window.parentIFrame && typeof window.parentIFrame.getPageInfo === 'function') {
+            window.parentIFrame.getPageInfo((info) => {
+              if (!modal.classList.contains('hidden') && info && info.clientHeight) {
+                const visibleTop = Math.max(0, (info.scrollTop || 0) - (info.offsetTop || 0));
+                applyStretchedPosition(visibleTop, info.clientHeight);
+              }
+            });
+          }
         } else {
-          modal.classList.remove('items-start');
-          modal.classList.add('items-center');
-          modal.style.paddingTop = '';
+          resetViewportPosition();
         }
         document.body.style.overflow = 'hidden';
       }
@@ -1453,9 +1510,8 @@
       function closeLightbox() {
         if (!modal) return;
         modal.classList.add('hidden');
-        modal.classList.remove('flex', 'items-start');
-        modal.classList.add('items-center');
-        modal.style.paddingTop = '';
+        modal.classList.remove('flex');
+        resetViewportPosition();
         document.body.style.overflow = '';
       }
 
@@ -1526,7 +1582,7 @@
           const pIdx = parseInt(proxy.dataset.accordionProxy || '0', 10);
           const targetPanel = accordionPanels[pIdx];
           const globalIdx = targetPanel ? triggers.indexOf(targetPanel) : -1;
-          if (globalIdx !== -1) openLightbox(globalIdx);
+          if (globalIdx !== -1) openLightbox(globalIdx, proxy);
         });
       });
 
@@ -1536,7 +1592,7 @@
 
       if (modal) {
         modal.addEventListener('click', (e) => {
-          if (e.target === modal) closeLightbox();
+          if (e.target === modal || e.target === modalStage) closeLightbox();
         });
 
         document.addEventListener('keydown', (e) => {
